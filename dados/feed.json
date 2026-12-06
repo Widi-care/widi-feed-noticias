@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-05T16:40:00.947Z",
-  "total_materias": 75,
+  "gerado_em": "2026-12-06T16:40:45.327Z",
+  "total_materias": 72,
   "fontes_ok": 18,
   "fontes_falha": [],
   "categorias": [
@@ -8,6 +8,34 @@
       "id": "ecommerce",
       "nome": "E-commerce & Varejo",
       "itens": [
+        {
+          "titulo": "Cultura Inglesa abre 12 franquias em 2026 e amplia presença em São Paulo e no Rio",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/05/12/2026/servicos/cultura-inglesa-abre-12-franquias-em-2026-e-amplia-presenca-em-sao-paulo-e-no-rio/",
+          "ts": 1796511620000,
+          "data": "2026-12-05T23:00:20.000Z"
+        },
+        {
+          "titulo": "Magalu integra plataforma de vendas ao Muse e aposta em AI commerce",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/05/12/2026/tecnologia/magalu-integra-plataforma-de-vendas-ao-muse-e-aposta-em-ai-commerce/",
+          "ts": 1796510961000,
+          "data": "2026-12-05T22:49:21.000Z"
+        },
+        {
+          "titulo": "Fiesp promete recorrer para adiar em um ano entrada em vigor da reforma tributária",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/05/12/2026/economia/fiesp-promete-recorrer-para-adiar-em-um-ano-entrada-em-vigor-da-reforma-tributaria/",
+          "ts": 1796510213000,
+          "data": "2026-12-05T22:36:53.000Z"
+        },
+        {
+          "titulo": "Feira em São Paulo conecta sellers a fornecedores de produtos asiáticos",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/05/12/2026/noticias/feira-em-sao-paulo-conecta-sellers-a-fornecedores-de-produtos-asiaticos/",
+          "ts": 1796486453000,
+          "data": "2026-12-05T16:00:53.000Z"
+        },
         {
           "titulo": "EXCLUSIVO: Vendas online da Elgin subiram 136% em novembro, mas faturamento cresceu em ritmo menor, de 25,5% - Times Brasil | CNBC",
           "fonte": "Times Brasil | CNBC",
@@ -30,25 +58,11 @@
           "data": "2026-12-05T13:00:22.000Z"
         },
         {
-          "titulo": "Vtex CX Plataform tem nova presidente; confira outras movimentações",
-          "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/05/12/2026/gestao/vtex-tem-nova-presidente-confira-outras-movimentacoes/",
-          "ts": 1796464844000,
-          "data": "2026-12-05T10:00:44.000Z"
-        },
-        {
           "titulo": "O custo do cibercrime: golpes podem tirar até R$ 57,8 bilhões do PIB",
           "fonte": "Consumidor Moderno",
           "url": "https://consumidormoderno.com.br/golpes-digitais-impacto-consumo-economia-brasileira/",
           "ts": 1796417720000,
           "data": "2026-12-04T20:55:20.000Z"
-        },
-        {
-          "titulo": "CCXP26 reúne 140 marcas com ativações, estandes, lojas e patrocínios em São Paulo",
-          "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/04/12/2026/marcas/ccxp26-reune-140-marcas-com-ativacoes-estandes-lojas-e-patrocinios-em-sao-paulo/",
-          "ts": 1796413935000,
-          "data": "2026-12-04T19:52:15.000Z"
         },
         {
           "titulo": "Como a Urban, da Aramis, quer reinventar a experiência masculina de vestir",
@@ -65,32 +79,11 @@
           "data": "2026-12-04T18:33:37.000Z"
         },
         {
-          "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
-          "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/04/12/2026/economia/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
-          "ts": 1796408688000,
-          "data": "2026-12-04T18:24:48.000Z"
-        },
-        {
-          "titulo": "NRF indica 20 experiências de varejo para conhecer em Nova York",
-          "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/04/12/2026/nrf-retails-big-show/nrf-indica-20-experiencias-de-varejo-para-conhecer-em-nova-york/",
-          "ts": 1796406096000,
-          "data": "2026-12-04T17:41:36.000Z"
-        },
-        {
           "titulo": "Consumidor.gov.br: reclamações sobre crédito pessoal crescem 612%",
           "fonte": "Consumidor Moderno",
           "url": "https://consumidormoderno.com.br/reclamacoes-consumidor-gov-bancos/",
           "ts": 1796404948000,
           "data": "2026-12-04T17:22:28.000Z"
-        },
-        {
-          "titulo": "Arezzo estreia no TikTok Shop e testa live commerce como novo canal de vendas - E-Commerce Brasil",
-          "fonte": "E-Commerce Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdHZ4M1NnZ2RfcTN5cU00QlBYazhmUXl4dkFRaWJUU0dVX1ZpYy1wSXZQamQwN2ZIV3ZDVExxNzBpUmFvQzhYUllZa3otNzJqM0swTG9LSnY4NWZrWVBYSnpfODVIUUNSczhvMnhXNWZsZUpZR3E4UHZmRWNmRmZrXzBB?oc=5",
-          "ts": 1796403002000,
-          "data": "2026-12-04T16:50:02.000Z"
         },
         {
           "titulo": "O retrato do consumidor brasileiro na Black Friday 2026",
@@ -119,6 +112,13 @@
           "url": "https://www.modernretail.co/operations/walmarts-shop-to-light-may-hinder-discovery-but-it-has-its-wins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
           "ts": 1796320546000,
           "data": "2026-12-03T17:55:46.000Z"
+        },
+        {
+          "titulo": "Shopee lidera investimento em TV entre marketplaces na Black Friday - E-Commerce Brasil",
+          "fonte": "E-Commerce Brasil",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTZXQVJrckt2UkgtZmpMUEZyaFc1QzZpUDNSUHMyY3JtQ3J6Q2lJbVNPM0cyUEFTUEVTcC1Vb0JObnFlX0ZZbl9yZWlDZDlIY3BMY192eHQ3S1QxNHVmM2ZxRHNqVjZ4bVZ6M2FlVHZMc05wWlBwRVBrOUxEX3NvajVLZlRxSDlnbkpuRHh3?oc=5",
+          "ts": 1796317576000,
+          "data": "2026-12-03T17:06:16.000Z"
         }
       ]
     },
@@ -127,6 +127,20 @@
       "nome": "Beleza & Capilar",
       "itens": [
         {
+          "titulo": "Marc Jacobs’ Nail Artist Yulenny Garcia Creates a Custom Set Just in Time for the Holidays",
+          "fonte": "WWD Beauty",
+          "url": "https://wwd.com/beauty-industry-news/beauty-features/holiday-nails-marc-jacobs-artist-yulenny-garcia-1239419459/",
+          "ts": 1796572800000,
+          "data": "2026-12-06T16:00:00.000Z"
+        },
+        {
+          "titulo": "Marina Ruy Barbosa estrela campanha da TRUSS para lançamento de linha voltada a cabelos coloridos - Portal IN - Pompeu Vasconcelos",
+          "fonte": "Portal IN - Pompeu Vasconcelos",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRDhQOEc1ZjJSMVFZdEwwSmluZ1drZWdXYlUyeUNQT3hneU4wd2s4MVZfTDBSbzNYemF5cGhpNS1rZkpMV1BMOElWVEt0TmJWSU1tMTdyZ21yTFpxYTUtUjUzTFVvNFREWUZFZm5XUjJaaTlmTHZBclh2cTMwTjIzTWNwQVN1YVJNcjZjbzhyYkVlWEtkVXlYTXRxZGU0d1FqblVyRml5TTRQUVBpZEVDaTh1dk1DdHZkU2trOV9rVWVPcE00bVMwbWgyUmE?oc=5",
+          "ts": 1796541326000,
+          "data": "2026-12-06T07:15:26.000Z"
+        },
+        {
           "titulo": "Clémence von Mueffling’s Go-to Facialist, Caterer, Chocolatier and More",
           "fonte": "WWD Beauty",
           "url": "https://wwd.com/beauty-industry-news/wellness/clemence-von-mueffling-black-book-top-facialist-caterer-chocolatier-1239425886/",
@@ -134,7 +148,7 @@
           "data": "2026-12-05T11:00:00.000Z"
         },
         {
-          "titulo": "Mercado de beleza de prestígio movimenta R$ 4,7 bilhões com salto na categoria de cabelos e avanço do e-commerce - Brasil Inovador",
+          "titulo": "Mercado de beleza movimenta R$ 4,7 bilhões com salto na categoria de cabelos e avanço do e-commerce - Brasil Inovador",
           "fonte": "Brasil Inovador",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOWxCQWsxRzFZdFZDZm5lS0lHNzVRbTB3X1JfZHJwek5CRWdBdnN2aGllM1dESnQ1V3JJY3JWeGFxaXR3cW56QW5zaTNkUzk0NGJxdlp0UTNNTzI2MTI5dEkzcTNQSkE3amJSOUhJdTlvaEhDakpjMFZZdng2TWlBOUdEVlJvZmU3OWZ1RkdXSnRSc0NzY0h0c0Z6NVZUSU1zRFhVTVVWcmtDSXdlU2JDeVowZVlEX0RDcmVoRWhHSDgyaU5MRmtma2NmRk1nVlhxMXhZakFrWGU?oc=5",
           "ts": 1796421906000,
@@ -197,13 +211,6 @@
           "data": "2026-12-04T14:22:57.000Z"
         },
         {
-          "titulo": "De olho no mercado da beleza, nova loja de cosméticos abre as portas na Zona Sul de João Pessoa - Portal Ponto PB",
-          "fonte": "Portal Ponto PB",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcF9YSHZDWC16Nl8wN3daS1BpTTNLano2RmJfMWdmekRkZ0wyMGV6WF9idmZRMDZnUXVtTUMzcFpHemF4a0diM3R5eXVERGJ6ZkZBeElYekpDOGtmbUF6dE1JaDJNVV9KdVJCTWhqemlncG1GLUxnUmpTOE1hRjRQZElmSmdaVUo1Z0R3ZmY0U2JvaTQycEJvX0dybGR2c2U1aUVfcDU0ZXhTQWotVWZpb2RzQ0dlTXlNa2hodDkwRExrcG5rWVZ3cFJRLWtTRHd0T3lSU0RsQVgtQVRxTjQ1NXZRSzVUUnc?oc=5",
-          "ts": 1796393028000,
-          "data": "2026-12-04T14:03:48.000Z"
-        },
-        {
           "titulo": "How Hollywood Makeup Artists Perfect the Red Carpet Décolletage",
           "fonte": "WWD Beauty",
           "url": "https://wwd.com/beauty-industry-news/beauty-features/red-carpet-decolletage-body-makeup-skin-care-tips-1239412268/",
@@ -230,13 +237,6 @@
           "url": "https://www.glossy.co/podcasts/glossy-podcast-is-holiday-2026-the-tipping-point-for-smart-glasses/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
           "ts": 1796360400000,
           "data": "2026-12-04T05:00:00.000Z"
-        },
-        {
-          "titulo": "Ulta Beauty Surpasses Q3 Expectations, Unveils NFL Partnership",
-          "fonte": "WWD Beauty",
-          "url": "https://wwd.com/beauty-industry-news/beauty-features/ulta-beauty-surpasses-q3-expectation-nfl-partnership-1239479697/",
-          "ts": 1796336648000,
-          "data": "2026-12-03T22:24:08.000Z"
         }
       ]
     },
@@ -244,6 +244,27 @@
       "id": "investimento",
       "nome": "Investimento & Mercado",
       "itens": [
+        {
+          "titulo": "O clube de 2 mil sócios acaba de ganhar um hotel em Lisboa (e agora mira o Brasil)",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/finde/o-clube-de-2-mil-socios-acaba-de-ganhar-um-hotel-em-lisboa-e-agora-mira-o-brasil/",
+          "ts": 1796558778000,
+          "data": "2026-12-06T12:06:18.000Z"
+        },
+        {
+          "titulo": "O astro de Hollywood Matt Damon mobiliza o mercado financeiro para levar água aos mais pobres",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/finde/o-astro-de-hollywood-matt-damon-mobiliza-o-mercado-financeiro-para-levar-agua-aos-mais-pobres/",
+          "ts": 1796558740000,
+          "data": "2026-12-06T12:05:40.000Z"
+        },
+        {
+          "titulo": "K-beauty M&A stays hot even years into export boom - The Korea Herald",
+          "fonte": "The Korea Herald",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YYm1WdldOWUQ1YnlGNTN1MWFsQXdFMGF2aTItd1IxeHJWMW1fRUU5cm1OaUZuT05CSnBSSmtVX1VJMjN4c1NmSzhpX3BEYkhCX0VIdmZzSQ?oc=5",
+          "ts": 1796558573000,
+          "data": "2026-12-06T12:02:53.000Z"
+        },
         {
           "titulo": "MEMÓRIA: Michael Caine, o cavaleiro que não temia a morte",
           "fonte": "NeoFeed",
@@ -273,20 +294,6 @@
           "data": "2026-12-04T22:25:34.000Z"
         },
         {
-          "titulo": "Mercosul chega à encruzilhada entre a reforma e a irrelevância",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/economia/mercosul-chega-a-encruzilhada-entre-a-reforma-e-a-irrelevancia/",
-          "ts": 1796421830000,
-          "data": "2026-12-04T22:03:50.000Z"
-        },
-        {
-          "titulo": "Com gatilho para isenções, teto em precatórios e sem Previdência, novo pacote fiscal mira R$ 80 bilhões",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/poder/com-gatilho-para-isencoes-teto-em-precatorios-e-sem-previdencia-novo-pacote-fiscal-mira-r-80-bilhoes/",
-          "ts": 1796419519000,
-          "data": "2026-12-04T21:25:19.000Z"
-        },
-        {
           "titulo": "Terceirização de cosméticos: como a Tessora cria marcas com aporte de R$ 400 mil - Pequenas Empresas & Grandes Negócios",
           "fonte": "Pequenas Empresas & Grandes Negócios",
           "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbmZSbmZrSlJTZkNkbmxPM3pvajhWbjFHRlhPU0dhdDRoRDZuRmNSRlBvMTlyQ2xBOVU2YzlDc0VLUUQ3M0ozZC0zMVdjemxmbjdfT0pDeVM0cjVWNWRXVGpmZXFET2UzSHRjd1kyeGxla2gyQW80Tk84eXNadzlTSmdia25ZQTdzZFpqNWU2NG10T0xCSnRvdlBmVlhMOUpuVUFTZ0U2NVhSNkN4VUFEUFlnMTllNGFpV1JNWWxNNnEzampkTU80cUFLR0F5emc1VXlBNEt5UVVUT21CdldPVUpQSzBrTXlkeGVCeHVYakNLZkk00gGDAkFVX3lxTE9yQ01zRFBKd1BDYWdxOU5hUk1zS2hOSEx5ekdfVGFHQ0RxaXVfSTBZUTZVS2h0TFdRdXhZWXl6VXE2TE9jQUhBQUI5djdMaE1PQkNJUXRGU1NZWGVJQ2lEc3hSeXgxX1o5WS1qMkp4Y1ZlM3FINDJ0ellNVmc1QzhoNUZLSERLZXRJVS1CQlZkbjF1aW9VZkdsRWNaM2lfTHhFcUJzMHRGSWpJUHRpWHdLU0NMMGVaSUIzOWpjZk5wOGJXbk9KQjhVS0JXZUQ3Nlh4bzJlLWx2azVqRkdwNzBaWW9xd3RGdDFta2FNSElkcXFSMjdqb2hsX29XaW5HcWZtbjQ?oc=5",
@@ -299,13 +306,6 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UdGs0ZVpZQzVIYnF4blpiZFZQV05kTUJEMUtBcW84eVZhU253bzhRYzZBTjFNeGQ0UnZIMzYyYWN4dVFrOFd1dW5NcHU4c1NtbGJ4ZjlDanM1SVE2eFZlQ2NCVGtZM0kwODU0anBJaUlMUQ?oc=5",
           "ts": 1796399400000,
           "data": "2026-12-04T15:50:00.000Z"
-        },
-        {
-          "titulo": "Gulf capital bets on K-beauty factories, not brands, amid capacity crunch - Personal Care Insights",
-          "fonte": "Personal Care Insights",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUVLeWttaW1fTy1NNVB5c3M3SHJPMkkwcElMdjl4cmlIYXBKNDlNbXBtRHhRbmIzMlF0YUw3NjhlcnlJa2taV0FhNkhiMy1LRURrZ3FpVl9BOV94aHk5WGFhT2FSMFpOV3pvVmVWU0lfX3BhWmtmZjlzR3Fady1mRmJoSVQ?oc=5",
-          "ts": 1796398441000,
-          "data": "2026-12-04T15:34:01.000Z"
         },
         {
           "titulo": "Empresas de Capivari participam do lançamento do Polo de Cosméticos do Estado de São Paulo - Prefeitura de Capivari",
@@ -329,18 +329,18 @@
           "data": "2026-12-03T09:50:00.000Z"
         },
         {
+          "titulo": "The Business of Hailey Bieber: Building rhode Beyond the Billion-Dollar Deal - boardroom.tv",
+          "fonte": "boardroom.tv",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40eTltV3NmM3c3WmkwSUw2R2Jxc3RjdUVkV0pIZ004MlJNdk1HU28xek9fX0xidmlZYm1vd0I5S1hfS1NTUEJrdXJoQy0tLVdnRnIxa2Jud3ptRGRpVDNuUkpMOFF4R3NpZnBKMWhSZmttZw?oc=5",
+          "ts": 1796284800000,
+          "data": "2026-12-03T08:00:00.000Z"
+        },
+        {
           "titulo": "Here's How Much a $1000 Investment in e.l.f. Beauty Made 10 Years Ago Would Be Worth Today - Yahoo Finance",
           "fonte": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHhvdlo1QmJQSG1KRzF2d0pnQThPU2xBc05halpSbjl4blkxX3JSZVVUOTJzS0kxeC1YbGlIX0d4NlNOQkdIdHp1RGZTaTdQanE4X3otdTRCSW9ldWlYMDlEV0l3WDE5ZnhBaWJndThXdk01dGxwdm0xSjRVbkpaem9XcDRDRVFoeW01eTlESFJ3U2RCcUstag?oc=5",
           "ts": 1796214601000,
           "data": "2026-12-02T12:30:01.000Z"
-        },
-        {
-          "titulo": "How Beauty Brands Are Investing in Black Consumer Loyalty - BeautyMatter",
-          "fonte": "BeautyMatter",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVktva1ZkRWs1ZDZRWjI3aVcxdHVCZHBpa2Vaa1FrOVdLT3ZBaGFSbXB0R0dRVTFUemVoQUFpdFViLUlQWFhCTm5mdldkQ0h5SGstTlFlZkZzNzVQcVh6OFdudzV6WFJVai0yQUZQZVpNZDNPVVJ5ZFdENldwaUtUMlVFYkl6STZNTmY5LXFQVmdpZy1OSUE?oc=5",
-          "ts": 1796212342000,
-          "data": "2026-12-02T11:52:22.000Z"
         },
         {
           "titulo": "Por que os grandes grupos de beleza estão comprando menos marcas - Exame",
@@ -377,18 +377,11 @@
           "data": "2026-12-03T19:57:01.000Z"
         },
         {
-          "titulo": "PortosRio investe R$ 8,85 milhões em Truck Center no Porto de Itaguaí - Tecnologística",
+          "titulo": "Transporte concentra 91,8% das emissões dos operadores logísticos, revela ABOL - Tecnologística",
           "fonte": "Tecnologística",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMHp4UlNaeVBLRE55VmlsQTlSV1ppcVByWU1lWkt4dDM2ZnV0ZzZibE83SzV6NEQ2Q29Bc2FVWTVBOVB0VkQyNHg2Y2YwNmx3bURwdmNEdWljZnNnLUJqYUNmTkZLcW1RSmtKSDFhV1ozc0xwMk9vVmtBbXdBNUhCX0VNV2RMdzNXbXpWTnNycHVwS3F0VkpqTG1tS0lGZGV2NmhHeF9rTEQ2QWdUcVpOUW5ORGF0Z29GSlFqVTF2aEtKMlJzdlFr?oc=5",
-          "ts": 1796306870000,
-          "data": "2026-12-03T14:07:50.000Z"
-        },
-        {
-          "titulo": "AWS está otimista com o Brasil em 2027 - Baguete",
-          "fonte": "Baguete",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRekprRl9ZSTJZNThiY1g1LXBrRUlwcmJBYklOX2RMMzl5elE5U3gwdVA4V2JCY1d3NUM1TjM1bVpEcm53b0NKU3Q3SHR2enVZY3lnc3laVVJDM0lTSFRnd1BUSlQ0dFpINTl1aDRuSWNqa1BDaWNMUHlmelAybFE?oc=5",
-          "ts": 1796263438000,
-          "data": "2026-12-03T02:03:58.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdlpiYnNxTWpYWWd5QlZBRV93X2tVeVRtQ0p0QnpCR3dzdFNNT0tBdlhLWnp6YzVqSkxDSVl3MTJMNFRZTjZ2cldWUjl4VXJNNS0zY21lRWN5V09vQnhQQ0RFS2tKV2FvakNHcVA2RW8yZ3dtQmxPeUVHVWNaZXMzNlJqQnQtLWtrM2NlNmlVUWgyaDVUWktfMFd4NGQwQlRnTUEzX1pqLXNnMDFJZElwTnpFMWFZQjcteV9CVGR0X0ZqNHRlblBDWDk5YmRLYUVEUXVkTGhad1BPdWtFZHdF?oc=5",
+          "ts": 1796237397000,
+          "data": "2026-12-02T18:49:57.000Z"
         },
         {
           "titulo": "NACEX soma 607 cacifos e chega a 1.529 pontos em Portugal - Distribuição Hoje",
@@ -405,25 +398,11 @@
           "data": "2026-12-01T17:35:52.000Z"
         },
         {
-          "titulo": "Fim de ano pressiona a logística e acelera uso de IA e integração de sistemas - Portal ERP",
-          "fonte": "Portal ERP",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWF9QampSaVE4MURiN3duc0hmTlJHaVNvMUVHU3B4cWFBa1AyeFA4YTRacUpSMlU3bzFpMHhVUERkMjIxc19Ua3lYamw1cl94cllldFpPR1VyWm01UnBZZl8weURtaV9iS1ViVk5UME82NEw5T2UtQnItUXlYSDF1VG9seG1xQzZTRTJ2Q0ZITTkyblFUQUdBLWRGQVd6UEFxYXROS2VPbGhHZ0tWcWc?oc=5",
-          "ts": 1796065021000,
-          "data": "2026-11-30T18:57:01.000Z"
-        },
-        {
           "titulo": "Logística reversa precisa deixar de ser privilégio dos grandes centros - E-Commerce Brasil",
           "fonte": "E-Commerce Brasil",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaG9pZUxTSlpYa1dNeXhqakwtSkt3Sk45RDdKUVoxc1pTc3NPbXdDUFlXMWE0ZDU0d0FfZ1dnS2Mwb2ZRT0RwMDRTVWg2OTVmaDJ4UWwxbC1MODJndVItZmxkbWk2NEV5OXZnYkxGYl9GaVpwdzkzb05pbFNRNjRoM3JIRk5HeUxtNlhJR1JFcU4xYWo5UV9hemJsbkVqOWF1aDAwR0M5Z1NVVWJSWmpvODQ3OA?oc=5",
           "ts": 1796047200000,
           "data": "2026-11-30T14:00:00.000Z"
-        },
-        {
-          "titulo": "Fernando Yunes do Mercado Livre no Brasil consolida a liderança logística e financeira do varejo digital - Brasil Inovador",
-          "fonte": "Brasil Inovador",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1Y3V3czYkFlamk5V0hETmFOOWRUbDVtODFLRE1tZ1NkVndZaXdvd2N5dDNxeW8zamJoZTdKR3BScnVBZnJHbVMxdWwtNXlBXzVaQ2xuYXdfUnNOMlNOYVhmcUlKSmVSQ2wyVDNIYXhTdUdZX3loZ0xqZUE3NHctQ1BFX3J5TGoyMmh6TjRpc2lxRGJXN2pZZGtyR0ZtdW9YdXhKeUZ6YmFMWHlvbTMzeElSMGh3RHhKTWxiTms2emRkMGUteTZyUnI5UWd5Q3FN?oc=5",
-          "ts": 1795922993000,
-          "data": "2026-11-29T03:29:53.000Z"
         },
         {
           "titulo": "BBM Logística promove Gilberto Hugen à diretoria de E-commerce - Tecnologística",
@@ -449,8 +428,8 @@
           "titulo": "Marina Ruy Barbosa estrela campanha da TRUSS para lançamento de linha voltada a cabelos coloridos - Portal IN - Pompeu Vasconcelos",
           "fonte": "Portal IN - Pompeu Vasconcelos",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRDhQOEc1ZjJSMVFZdEwwSmluZ1drZWdXYlUyeUNQT3hneU4wd2s4MVZfTDBSbzNYemF5cGhpNS1rZkpMV1BMOElWVEt0TmJWSU1tMTdyZ21yTFpxYTUtUjUzTFVvNFREWUZFZm5XUjJaaTlmTHZBclh2cTMwTjIzTWNwQVN1YVJNcjZjbzhyYkVlWEtkVXlYTXRxZGU0d1FqblVyRml5TTRQUVBpZEVDaTh1dk1DdHZkU2trOV9rVWVPcE00bVMwbWgyUmE?oc=5",
-          "ts": 1796428846000,
-          "data": "2026-12-05T00:00:46.000Z"
+          "ts": 1796541326000,
+          "data": "2026-12-06T07:15:26.000Z"
         },
         {
           "titulo": "Lançamentos de beleza de novembro de 2026 que merecem entrar na sua nécessaire - Fashion Bubbles",
@@ -529,6 +508,13 @@
           "data": "2026-12-04T18:52:05.000Z"
         },
         {
+          "titulo": "A busca do consumidor online mudou de endereço e a estratégia precisa acompanhar - E-Commerce Brasil",
+          "fonte": "E-Commerce Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTBwSV9qZlBscFgwSGlaX2dzb1EzTHVzMHVRTmEtUEF2SUxnQ2tYVDdRb21iNUxkYW14SEpmRExEcWU1elF4STFOOWhLR3h3M0VieFdVMTlkY1BabmZ0MUtHNjJQUzQ3aEo1bHJYcW1ycUs4Nl9IMm5aQ0pLYjFXYVNNVkRFVFVYY3VoM21FMW01OE9rb19rU1ZEWURwTGd6bmJENzhyWlQ3eTNYb3hEMDVVRHlDeTBORkNrcFRyaU8?oc=5",
+          "ts": 1796302800000,
+          "data": "2026-12-03T13:00:00.000Z"
+        },
+        {
           "titulo": "Seus creators trazem retorno financeiro ou apenas audiência? - E-Commerce Brasil",
           "fonte": "E-Commerce Brasil",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlZRZnNaTDRWODBPNmcyT0RrWktlcjhsb29lNWU5V0J4dlFoQzNQM1BqeVRBRVc5RnRxWW1QbC0tSExFSkU4MXZtaTllbWFoVTdla2daMno3VVVZd2s5c1NUMm1FWmFBV1Y3OUhoX3VzcDhzNzl4TG0tM0JCa05CQjhiUDdNMzlmLXNuUm5KRjRFWkY0MEg5UllOWjhOd01lY05IdA?oc=5",
@@ -555,13 +541,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmtfZGVldGhLNTN3dzlwbXJrQktPWUNsRUpqd0JTNWY3OGZBdmVVWlh1Ui1rWHFnWHBCcjRpZVdXaEppcVVGdVBaMGRTd20xTXRFZm9IOTRaU2NDMEF4TE03WW0zVTRnS3NKWTcwY1RUam9NZVhnZWRhZHVyald0TElfRFBsZXhqa2NrUzJIYWU2OW1kYk1oRFpsbVVrNHpIelZHVlVGdHY?oc=5",
           "ts": 1796052840000,
           "data": "2026-11-30T15:34:00.000Z"
-        },
-        {
-          "titulo": "Brev Partner é eleita Agência do Ano do Setor Digital no Prêmio ABC 2026 - ABC da Comunicação",
-          "fonte": "ABC da Comunicação",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTN5NlRySUdRbXNZeWROZmVfZGUycGNUTENDYUhLR0NTeGxnb25IVERTTkJaLUVZdkd3ZTBuUko5X3c2UTM1T1pMaTZNQ0lRQ3F0a3hMaDFONlJwNE9mU0dyNW1kMHNiV2tYUEdKcFY5Z191eWtvc2c1MlNCQ24zbkF1cnp1aDF0T1l6U1dFZW9nbklwNTVzMWdORHN1c1hUNlZ3SHBOdkEyOFBITFE?oc=5",
-          "ts": 1795939200000,
-          "data": "2026-11-29T08:00:00.000Z"
         }
       ]
     }

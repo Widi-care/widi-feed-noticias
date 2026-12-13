@@ -1,19 +1,56 @@
 {
-  "gerado_em": "2026-12-12T23:28:51.314Z",
-  "total_materias": 73,
-  "fontes_ok": 18,
-  "fontes_falha": [],
+  "gerado_em": "2026-12-13T23:18:00.925Z",
+  "total_materias": 72,
+  "fontes_ok": 17,
+  "fontes_falha": [
+    "Concorrentes (lançamentos) → Google News · \"(lançamento OR \"nova linha\") (\"S…\": vazio"
+  ],
   "categorias": [
     {
       "id": "ecommerce",
       "nome": "E-commerce & Varejo",
       "itens": [
         {
+          "titulo": "Do total de contatos de compra nos canais digitais, apenas 9,1% viram vendas",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/13/12/2026/noticias-varejo/so-91-dos-contatos-de-compra-nos-canais-digitais-viram-vendas/",
+          "ts": 1797184828000,
+          "data": "2026-12-13T18:00:28.000Z"
+        },
+        {
+          "titulo": "Elly Lilly vê Brasil como estratégico e quer País em seu ‘top 5’",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/13/12/2026/industria/elly-lilly-ve-brasil-como-estrategico-e-quer-pais-em-seu-top-5/",
+          "ts": 1797181583000,
+          "data": "2026-12-13T17:06:23.000Z"
+        },
+        {
+          "titulo": "Consumo de produtos de bem-estar avança no Brasil e cesta de indulgência recua",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/13/12/2026/consumo/consumo-de-produtos-de-bem-estar-avanca-no-brasil-enquanto-cesta-de-indulgencia-recua/",
+          "ts": 1797163218000,
+          "data": "2026-12-13T12:00:18.000Z"
+        },
+        {
+          "titulo": "Pequenos negócios podem aumentar vendas online em 113% com transformação digital - Times Brasil | CNBC",
+          "fonte": "Times Brasil | CNBC",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUl6dktSaUJJb004NlVnZlB2NmluWElzSTdJUm9qTEFvOWd1b0ZXa3ctc21yUnBaU244SWQtM0Q0XzBCZ0JrVUw0LXBHaHR0NGlxU0J2ZC1ySU95dy1uT1dyelVtN1dJNVBLYWZLOUp6RjVYeUxLSnpuSkNTREV5MEY2bGZER1c0cDgtUEVINkhxR2RuSkFONEk2U2tvbXVrUmZmUmgtT3J1eEt6?oc=5",
+          "ts": 1797161400000,
+          "data": "2026-12-13T11:30:00.000Z"
+        },
+        {
           "titulo": "Nem o Natal salva: varejo paulistano deve registrar queda de 9,9% nas vendas",
           "fonte": "Mercado&Consumo",
           "url": "https://mercadoeconsumo.com.br/12/12/2026/noticias/nem-o-natal-salva-varejo-paulistano-deve-registrar-queda-de-99-nas-vendas/",
           "ts": 1797109200000,
           "data": "2026-12-12T21:00:00.000Z"
+        },
+        {
+          "titulo": "Compras de Natal de última hora exigem atenção contra golpes online - Agência Brasil",
+          "fonte": "Agência Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEd3QmkzeXl0WHlNVkJhQjlrLTh3eEw2cEpTaDdRSFppNG9RTzc2bFFSdDJEYlBoM1gweWxUVEZpYjc2elA3eXR6RUdUZ2JoWTJtYTJVMFh2R2xMcUYzcFNvMEJUZFJ5VjRZNEUzSEktLW1jYU1zbzRheWdZOUZOX2kweGZEZHowWGpmYm9iZWZITUxMcGtjTUNRb0lNbTVnUUJLd1pxTVM4ZXBrYWh2cmQ4YkxFSU5vVzc2bHRUS2ctREU?oc=5",
+          "ts": 1797103500000,
+          "data": "2026-12-12T19:25:00.000Z"
         },
         {
           "titulo": "Pink Cheeks inaugura primeiro ponto físico em shopping da Zona Sul de São Paulo",
@@ -28,27 +65,6 @@
           "url": "https://mercadoeconsumo.com.br/12/12/2026/noticias/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal/",
           "ts": 1797083763000,
           "data": "2026-12-12T13:56:03.000Z"
-        },
-        {
-          "titulo": "CNI: Oito em cada dez empresas querem adiamento da reforma tributária",
-          "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/12/12/2026/industria/cni-oito-em-cada-dez-empresas-da-industria-querem-adiamento-da-reforma-tributaria/",
-          "ts": 1797079841000,
-          "data": "2026-12-12T12:50:41.000Z"
-        },
-        {
-          "titulo": "PGR defende adiamento do início da escala 5X2",
-          "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/12/12/2026/economia/pgr-defende-adiamento-do-inicio-da-escala-5x2/",
-          "ts": 1797079185000,
-          "data": "2026-12-12T12:39:45.000Z"
-        },
-        {
-          "titulo": "Bio Mundo tem nova CEO; confira outras mudanças",
-          "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/12/12/2026/gestao/bio-mundo-tem-nova-ceo-confira-outras-mudancas/",
-          "ts": 1797069642000,
-          "data": "2026-12-12T10:00:42.000Z"
         },
         {
           "titulo": "Novo SAC: o que avançou e o que ainda falta regulamentar?",
@@ -103,22 +119,8 @@
           "titulo": "Veste amplia vendas com estratégia que integra lojas físicas e e-commerce - CNN Brasil",
           "fonte": "CNN Brasil",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN1o2ZEtyeEpMSjcxYXdrTmUxT0g3NXNWalA1bkFJM0tvb0ZTNWtnNFJFam5hanByQy0tUndkZHZ6MWRILUxMd1ptWUFBVDRScFdiR0NNM2ktckloVk1mV2Z1Uy1yTXhDOVhPUEpyOFFpOTlmVWxvYzNMR1k5Yy16UVVET0FSTjk2RnlvYTJuSUNqTW1Cb1ZPZHllcHF3YUcxNUNPODl2WkhtQXRyUnNOandtYjhQMGtzTHN2WXNlT3Z4ZTJ4NUE?oc=5",
-          "ts": 1796994634000,
-          "data": "2026-12-11T13:10:34.000Z"
-        },
-        {
-          "titulo": "Costco’s slowing membership growth puts a damper on earnings",
-          "fonte": "Modern Retail",
-          "url": "https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-          "ts": 1796941033000,
-          "data": "2026-12-10T22:17:13.000Z"
-        },
-        {
-          "titulo": "Marketplaces e lojas de aplicativos entram na Cide-Digital aprovada na Câmara - E-Commerce Brasil",
-          "fonte": "E-Commerce Brasil",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNVRQeEQ5U0dndS1VLXlPeVZ2WklLd3NfWWZ3S3A0RjhLUzdXUUtlV1ZXSGxHc1ZrU3oxa3M1TDdkYU52eUZvTC1MM203RkVmbXZhTXpTNDI3cU9mLXlfWXhodVZwY1hib21reEd6UWFiTzR3U3MwWk82alhUV2dIWGJEYzAzMnUwUmdhVzdFMVktdENVTG9VbFVoNV95QTVjNTluN1ZUU3FfT2lDaWtaLWQ1N1pzR3dzNGQtYlFR?oc=5",
-          "ts": 1796931458000,
-          "data": "2026-12-10T19:37:38.000Z"
+          "ts": 1796983834000,
+          "data": "2026-12-11T10:10:34.000Z"
         }
       ]
     },
@@ -127,11 +129,11 @@
       "nome": "Beleza & Capilar",
       "itens": [
         {
-          "titulo": "Envelhecimento da população impulsiona mercado de xampus que disfarçam fios brancos - Estadão",
-          "fonte": "Estadão",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGd4dnl6N0dnMVhWelUybGc1QmtFVVpKUDNIbTlKYlpOM1FFYnQtRmlmNGI5akZDVFJDRjladE55aE5PWjR2UlhNMGRfTFBXQmY5b05CN1FsczR1VGpVY3BPeWJEd2M1dnpJc3FNQXBBeklHR1ptVXFrTUgtMnRtZjhsSGh2RXBEbHA2Yzl1Y2xFaWZWRC1FM3NvRXlGTFk0Ny1hNWVhMmdKVTV1WFN5VmpkOE1qMU1tS0JnOERyT2ZQTi1UbVp4VNIBzgFBVV95cUxNSktHQzM4ZlViNlhHWDl1cUJjQ0hPSkRaWkRWUjVOWDByYlhaUkREOTdlM1BqMTROVUtid1lsX0JhbEpaek5BQzJRRnhJVVBvNmVNNllLNU4xVW43aW9TYzRPOTUzRTY1Rk9ScjNBZ2FPa2pja0lGT01rOWhEZ2xLQktBS1JybnVHclhadFF4aW9fa1hXY3kxUkg3Q1JmTFo4ak5ZNXY0Y1VrSG45UlBOZWM3a2NtaFMxcmthQVp5RVItemR0SF9ObDZxWmJtZw?oc=5",
-          "ts": 1797022800000,
-          "data": "2026-12-11T21:00:00.000Z"
+          "titulo": "95% das mulheres negras não encontram produto para cabelo cacheado ou crespo - Espaço do Povo",
+          "fonte": "Espaço do Povo",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EakhxS1IzY0xoUUZqYW1XN281ZmM0UHhjQXR3R0YxQ2xlOFppbExydllRd0hVVGZDb21YVERYOXZTTGV3aHVwMXF5V1oya0xEcFMtLU9TQ3NFQjh3YmNacWI3YjFiUEV5T0pKTkE2SWV3QXFEeDM3Y0hvZTg?oc=5",
+          "ts": 1797163200000,
+          "data": "2026-12-13T12:00:00.000Z"
         },
         {
           "titulo": "Calvin Klein apresenta Smooth Berry e Satin Cream no Brasil",
@@ -139,13 +141,6 @@
           "url": "https://cosmeticinnovation.com.br/calvin-klein-apresenta-smooth-berry-e-satin-cream-no-brasil/",
           "ts": 1797020199000,
           "data": "2026-12-11T20:16:39.000Z"
-        },
-        {
-          "titulo": "Lançamentos: Mercado de beleza e perfumaria começa o mês de olho nas festas e no verão - Globo",
-          "fonte": "Globo",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaEhOdFpYLWg2TnlhMG14RzRSdG5TbnVLZkRtbVhOY3h1aGU3V0RQTWZrem5BQy1WZGxGcFBEWWZsZWNkbmxzS0ZyNGRwWlozSElxR1preWRXd0tQVlpJR0lRSlljeVN1N2V4d2N0MEZHRk1LN3FQWUZic09JZldYYWtWWXYyNXB6cXhsczNjUzhJc2x6SVVEWU1DUUZwMGxIVm9IWkJ1WjN1blBZd0ZYeTMyNEdISk40TVJWamJsdmpjaGFJcDRLYThNbklqR2ZteTFxNjR6alBjNkhzLXZLMER5NWw3QdIB9AFBVV95cUxQWE05Z2VCbXpBc3lJTlhQY2FxUWl3WnJlUUxKZjFidU1iUndHa3lVRnJPREdkZjFMQW5vOEtQQ2JNempSeV93SDN0OUhDcDg5QVBYaGg5cm00ajYzVjJEcUZCVVZYdFBITU9HbXZ4czZyNHhXSUQtUHhyMU5TeTVwOTlUb3VFNE1oVmRmZlZ0VXhpZGlFRGI0OVVXZEM0b2lsTjNxczY1Nl9ZdEU4bUhuWmtkSVBLVFpQeGdpVWJ2ZDNLZTNkSVZxWVVISmpxdEIzZ080ajJ0YlZrM3R6OFFWRUZqT09CN1dxTUt1QWZKSUdMU2t0?oc=5",
-          "ts": 1797013781000,
-          "data": "2026-12-11T18:29:41.000Z"
         },
         {
           "titulo": "Vult apresenta BB Stick com FPS 80 e seis cores para simplificar a make de verão",
@@ -232,6 +227,13 @@
           "data": "2026-12-10T15:50:00.000Z"
         },
         {
+          "titulo": "Boticário amplia parceria para transformar cabelo descartado de salões em mantas contra óleo no mar - Estadão",
+          "fonte": "Estadão",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2ZuMHRBT3QzMmNHOXhNVW5IVDlpdTUtdGM0bHVpdk0tX3lIZG82Y3FPRjJ4U2RKS3d2NHFHakR3NHBzaWNISm1VQ2pGcDRzdGRBT29VSDhNOG41M2ZEZFVVVjFPQlBqQXpSQWFhNlRDMHFCNlRIR2piN01yRmQ4MngwcE9ObDRodEpIYllMbDQ2RXExZVl6cFhPTUxjTHBlemhhNTZFa3BpOHpGd0taSjRXQknSAboBQVVfeXFMTmF3ekg5ZGgxdWxrMTRTRTNsQjRxY3pCZFF2OHRleUdJNmdqSFhKVVhTYS1BbGEyQXo5NDRHZDJURElnT2tTWnlRMFdhcmVkQjBGTlJxdnBKQXVKajBNWmI4WF9rRk9FcU0xYndHcGhJQ0hDLUk2NU1TZ1pmVGdEd1lOY3MyZ3FjT2RnWU9HX2lNbjZNajJRZVJTVEcxZm5ydmRnbS1TVGYwa0hFVjVCek9ZMHdhWXV0OGV3?oc=5",
+          "ts": 1796910060000,
+          "data": "2026-12-10T13:41:00.000Z"
+        },
+        {
           "titulo": "EXCLUSIVE: Paul Mitchell Is Bringing Back ‘Baywatch’ Bombshell Hair",
           "fonte": "WWD Beauty",
           "url": "https://wwd.com/beauty-industry-news/beauty-features/baywatch-reboot-hair-paul-mitchell-partnership-1239487793/",
@@ -244,6 +246,34 @@
       "id": "investimento",
       "nome": "Investimento & Mercado",
       "itens": [
+        {
+          "titulo": "Congresso escancara (ainda mais) as portas da corrupção",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/poder/congresso-escancara-ainda-mais-as-portas-da-corrupcao/",
+          "ts": 1797190542000,
+          "data": "2026-12-13T19:35:42.000Z"
+        },
+        {
+          "titulo": "A economia que nasceu dos apagões em Cuba. Dica: a China tem a ver com isso",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/finde/a-economia-que-nasceu-dos-apagoes-em-cuba-dica-a-china-tem-a-ver-com-isso/",
+          "ts": 1797190258000,
+          "data": "2026-12-13T19:30:58.000Z"
+        },
+        {
+          "titulo": "O novo “power dressing” veste saia e redefine o figurino corporativo",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/finde/o-novo-power-dressing-veste-saia-e-redefine-o-figurino-corporativo/",
+          "ts": 1797166835000,
+          "data": "2026-12-13T13:00:35.000Z"
+        },
+        {
+          "titulo": "Quanto nos custa acreditar que o novo é sempre melhor",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/finde/quanto-nos-custa-acreditar-que-o-novo-e-sempre-melhor/",
+          "ts": 1797166549000,
+          "data": "2026-12-13T12:55:49.000Z"
+        },
         {
           "titulo": "O conselho de Meligeni: “É preciso ter mais cuidado na fase boa do que na ruim” (e não é sobre tênis)",
           "fonte": "NeoFeed",
@@ -259,34 +289,6 @@
           "data": "2026-12-12T12:05:11.000Z"
         },
         {
-          "titulo": "Aleijadinho no Vaticano e os novos caminhos da diplomacia cultural brasileira",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/finde/aleijadinho-no-vaticano-e-os-novos-caminhos-da-diplomacia-cultural-brasileira/",
-          "ts": 1797076845000,
-          "data": "2026-12-12T12:00:45.000Z"
-        },
-        {
-          "titulo": "Rafael Pavarotti, o paraense que mudou o olhar da moda",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/finde/rafael-pavarotti-o-paraense-que-mudou-o-olhar-da-moda/",
-          "ts": 1797076555000,
-          "data": "2026-12-12T11:55:55.000Z"
-        },
-        {
-          "titulo": "Brasil chega a 34,2 mil pontos de recarga para carros elétricos e mais de 40% já são rápidos",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/brasil-chega-a-342-mil-pontos-de-recarga-para-carros-eletricos-e-mais-de-40-ja-sao-rapidos/",
-          "ts": 1797024654000,
-          "data": "2026-12-11T21:30:54.000Z"
-        },
-        {
-          "titulo": "Qualcomm prepara “mini data centers” para o bolso dos brasileiros",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/qualcomm-prepara-mini-data-centers-para-o-bolso-dos-brasileiros/",
-          "ts": 1797019427000,
-          "data": "2026-12-11T20:03:47.000Z"
-        },
-        {
           "titulo": "Warren Buffett deixou lições de investimento que podem ajudar quem está começando - Times Brasil | CNBC",
           "fonte": "Times Brasil | CNBC",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVFp4WmpnX0NDN3UwdHFrUWxyR1J3TmE3VWpleXlKcmloZndXRUEzb2FCZXdqRDB4RVcwWGNSY3k0OXZ2bXdZVS0zSnlSSG81ZW91ckFlcTJnMXVPUExVeXZXa0hrYWIxRXFUUmFCc1pnUTNiQTZzTVNGZ1B3X3ZEUUVkbUZhRUdITkJUanhJOWFvcEZqdFBCNmYtQUFLOWhhb3c?oc=5",
@@ -294,18 +296,18 @@
           "data": "2026-12-11T15:00:00.000Z"
         },
         {
+          "titulo": "Beauty Dealmakers Are Done Overpaying For Hype. What’s Next? - Vogue",
+          "fonte": "Vogue",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVlzNDVqQldKelhmd2FSQTNnUzFkb1J3RUlXeEtUSHdlUUJvS3N4Z0g2S3o4V3RiN3Y4aTBvTWt2QXVrWTFhTTQzSUNTbm1JeGRsNHI5azI0TFAyNjVaS01LLXNGc1JLNFhlT0JvQkE3RnRjZDRlX0dKYXUxZDBGZmd0MGRXUkpqX1ZZcGZNNU4?oc=5",
+          "ts": 1796985000000,
+          "data": "2026-12-11T10:30:00.000Z"
+        },
+        {
           "titulo": "Outro Canal: Fusão de Warner e Paramount pode causar cancelamento da nova temporada de 'Beleza Fatal' - UOL",
           "fonte": "UOL",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa193TG9XSUpqQkpZbXU2SlI3akRqeDRJNXU3Ry1OdnlGNlhTYVRobDVWdElpZUhVN29fbi1MRGVTT0VJOVhjQ0FaWWphenk1ZHdVQzVFbU5xOF8tRFR2RU5tT1JHcHFPT2RDYkpCeHBOUzhWY1NubEs5dlFxMGhjajlxZWEyd1JNd0lpM1EyUUhfVlo4Q25NUGg1Qi1WakFEc1dtUHZGckV1aUsyMEhyU3p2eThxWFVaUEdTY3ltYk5XMDBNYklBS1BVWWNsQ3o1M0tVWDJkTW9FODJtYU93elhRcjAyd1IwekE?oc=5",
           "ts": 1796964636000,
           "data": "2026-12-11T04:50:36.000Z"
-        },
-        {
-          "titulo": "Marubeni buys majority stake in beauty brand Kitsch - Chain Drug Review",
-          "fonte": "Chain Drug Review",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeE14dW1wTWN4MFNpYl8xWmx3bDJNb2xtN01xakduWTJ3SHVILTNhYktLSTR0Y2pCSUlEN0FOUkpfV01uT3lRVHdrWXZUZkt6OURUd3BZTTJDa3hoNDEtc1RsUVg1TkMwekRaemNDb05ubHRLSFNEVWtqS2gxaWpyZ1FNYkVrRHM?oc=5",
-          "ts": 1796932197000,
-          "data": "2026-12-10T19:49:57.000Z"
         },
         {
           "titulo": "Pelo segundo ano consecutivo, O Boticário é a marca de beleza oficial do Festival Psica 2026 e reforça sua presença na região Norte - Portal Guarany Júnior",
@@ -350,7 +352,7 @@
           "data": "2026-12-08T14:29:00.000Z"
         },
         {
-          "titulo": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure - WWD",
+          "titulo": "Beach House Group Acquires Sunscreen Brand Standard Procedure - WWD",
           "fonte": "WWD",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWZvdHM2V2ZHOVVYUlh2ajFkVm9MNmlNRnc4ZWNiUFFjNDItUzFjQ0VUY0J6VkxVY2lLc1h5dFlzQmNEMTlfeVpCYkJBcTBsMXhYRmRRM3htR2dPVU1lRm5Ba01SUVNqQWtIMTUxMUdnTE1VbERlZkQ4bWlhR29WMVMxOHNQc29zQVUzNG9objdLeVJPQzdZanJ4WmlDeUktZFR2Y3BJbUtkdElpU1VhRHpwMA?oc=5",
           "ts": 1796706241000,
@@ -398,6 +400,13 @@
           "data": "2026-12-11T10:00:09.000Z"
         },
         {
+          "titulo": "MXP Transportes projeta expansão de 20% em 2027 em logística especializada - Brasil Inovador",
+          "fonte": "Brasil Inovador",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZTVsUkRmLUI3SkF6dGJUMUVScjF1bXNXMXZ5MjVqUlBENU5kdkJCRFdrMGwtQXR5blJPUHQwSUJ5a3RTdzRMbDNWbE1IdldMYnFfUFF2LU5PUXNqam9JYzNJa2pfWWl2cHBRd25DV2NzRVZSWjdSQUx1UFhCaGhqMEZLdkZudVZQNXc5eHZxUThDV2R6SjRnU2ptSDJNdlJzZVdxRl91TQ?oc=5",
+          "ts": 1796931005000,
+          "data": "2026-12-10T19:30:05.000Z"
+        },
+        {
           "titulo": "“Faturamento é vaidade, margem é realidade”, diz Leopoldo Suarez para as transportadoras - Mundo Logística",
           "fonte": "Mundo Logística",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlpleERaUS0yTEloaVZMM0I1cTFIMFdXWVg4VnFxWWNnZWd4MUZaeE1sVGFTWU9FWUU4aGF5RXJJck9ZY2NmV3JYLWI5dmxsUmpTUW1lZlM0VFM5cDREcV9NV29ZT2FkeDZncEIydUxzanFXREQwaE4xeFY3dF9KWkU0aWxtZHROU2RBRkRDTmw2b0pU?oc=5",
@@ -410,13 +419,6 @@
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSGtQODhQWUVFa3hBY2VtMkRKS2x3dTFKQXVJNktGeElzQ25IbXhSUkRaR3diRXA0dUZ4OFZrOEdVVnhqT25vNUFsbjhESGY0c0FqWnZWNnJVMmVrLXNnVWxvSE1RUDNsdDluRVVxOXZxdExjeEw2REdUbDhiZjlrekJTcVdCLXdFZjZNUW5nd2hpQTNMZWFteFpXekFkVS1RQngtREh2ZFE2dDhEQVI3aHc5a0NOSk9uZHhyN0xYSXYyZnR6VlU1U0ZPVUxUUQ?oc=5",
           "ts": 1796823668000,
           "data": "2026-12-09T13:41:08.000Z"
-        },
-        {
-          "titulo": "FutFanatics aumenta eficiência de entregas com operação própria de última milha - Mundo Logística",
-          "fonte": "Mundo Logística",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDNQREVGc3VqVEZmRWNZZ1VndzRCc3Bpa0JyMURMaG1qTW1zb1Q0RUgzQkxsU1dyb2V6U0dnemFwNWM4S3B5LUZZcV91Z1pYRkxwcFRoYnNudmJLOTNzUWliRllSbTVSaUFmcVNFQWl1UFlCaVNpUnc0Z3hRVWZlMXdKZEY3RTM1VWZxR2VyWUx0d2laNE40?oc=5",
-          "ts": 1796749228000,
-          "data": "2026-12-08T17:00:28.000Z"
         },
         {
           "titulo": "Volvo Caminhões nomeia Fabiano Todeschini como head de Desenvolvimento de Rede e Experiência do Cliente - Tecnologística",
@@ -451,13 +453,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rSGVkaTJXenBFOG4xU0JDck82ZGVhNUtrS1JtaV81cnNZejZjMkNMeVhtelA1TkVJY21vSk9EaHVkYVdiZmozQi1QR1J0WmdyRVN5Y01pOVVCMFZ6a1EtSVNDaTg?oc=5",
           "ts": 1796643039000,
           "data": "2026-12-07T11:30:39.000Z"
-        },
-        {
-          "titulo": "Lançamentos de beleza de novembro de 2026 que merecem entrar na sua nécessaire - Fashion Bubbles",
-          "fonte": "Fashion Bubbles",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2UwNEFqQnA4VktSM1ROQXNqTkRCZ3MyVHFpdHhfdDUzWTJYYlhhM2RaSVV6ZkhSU3A0cVhHWHBfWE1SaUJhLWhhc1lCQTZiWThwT3lkUWNtOHdPM3IyLUFReThFTzBhYlZrbDQ3b0Zad04xOWJ0czdyMlNMakdGb3daRl9DbXpDQkxlUEI3d1dXZw?oc=5",
-          "ts": 1796405708000,
-          "data": "2026-12-04T17:35:08.000Z"
         }
       ]
     },
@@ -465,6 +460,13 @@
       "id": "marketing",
       "nome": "Marketing & Venda Digital",
       "itens": [
+        {
+          "titulo": "AnaMid anuncia vencedores do Brasil Digital Awards e do Brasil Publisher Awards 2026 - Brasil Inovador",
+          "fonte": "Brasil Inovador",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdm9PbkFLNWJjNXlJc0d5RUNUQmw4VVQ3WUdPTlFaWXpNMVkyeVlnX3dQR3lDeV90c2d3MGp1VUxVTWwwX01MMDgwdE1EdmZjQ0JubXkta0sza2ZSODJrQUMxai1HT3hQLXBJVFpTWEt0VUN1OEVNel8xSUFsQzM1cjl2M181a2FOamZSSFVsbVhkRTNSNlpHV2djb2kxXzk2UUlKU2MyVUxiUF9wMndQaXFaWkxDUQ?oc=5",
+          "ts": 1797075608000,
+          "data": "2026-12-12T11:40:08.000Z"
+        },
         {
           "titulo": "Orçamento de marketing 2027: IA tira verba de mídia paga - iMasters",
           "fonte": "iMasters",
@@ -520,13 +522,6 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDVDU1ZjM3VjWS1pMmx6QU1ZX05nbkV0ODRsdUN6WTcwR0VkYUh5Tk5xeDRvemNzYjN4R2tqV2pkQnNDbUE5bG84dUNuMVp3OVBNcUg1bEk1V2xLTDhtUDlycG5sblJld0hFbmo4akV6OXU5THEwS3FjTVhsNHZpMFdIY0Y5dzRtQloxZTJWdmxEMEFRaG8xZGlqQTZfOHRiTnl6SEdB?oc=5",
           "ts": 1796994000000,
           "data": "2026-12-11T13:00:00.000Z"
-        },
-        {
-          "titulo": "Marketing de afiliados avança em setores tradicionais e ganha espaço na educação superior | SEGS Portal... - SEGS Portal Nacional",
-          "fonte": "SEGS Portal Nacional",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdG9IWGctMnkwV1pkMHhHemJ3N3hJMXFDcWxlYTZSWjF3OTJfdnZMTFVpSnFLQ3h0eTJkZE5JQVlwUG5YRTJtRTMtZVdOMWR6RXo2dE1lRnFpdHl4OTllYnQ3VmJfYlJZMEk1Sm5RaHdVSTJNWnNwdU85NXdRbmZFT3VWeHVMT0sxVEZDSnpwaXhwNXFaV3pfSkhOTUpzUlpOTzVneUs4YnF4NkJWekpBdl9kSVVKemRHWGFYQXVyOWgtNEpMQ3Fn0gHMAUFVX3lxTE5hRmw4T0xaNDVNX05sYktFMDhkSEJHZ1FBb1BpNUN3QlkwYVB1c3ZOTU1fOHV6OXlCUVVSOFZRRXlHYUdhWDUya0M1R2xDMXBkSmJ0YVRSZnJYeFVEamNIbC1wTmViLWNleWlxY1U3QVM5UWo2T1R1SFJITWt1bDZEeFJZUTljU01TSVc4NE1ZQi10T0V1U0lfc044NncxTkxiTF9qejg2NHY5bG9HaS16WUJLVjNwSzZCSmtGMjUxSEtMUzNlaGtfVXJBSw?oc=5",
-          "ts": 1796936637000,
-          "data": "2026-12-10T21:03:57.000Z"
         },
         {
           "titulo": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo - Exame",

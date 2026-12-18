@@ -1,56 +1,96 @@
 {
-  "gerado_em": "2026-12-17T14:43:37.465Z",
-  "total_materias": 77,
-  "fontes_ok": 17,
-  "fontes_falha": [
-    "Concorrentes (lançamentos) → Google News · \"(lançamento OR \"nova linha\") (\"S…\": vazio"
-  ],
+  "gerado_em": "2026-12-18T14:29:20.012Z",
+  "total_materias": 78,
+  "fontes_ok": 18,
+  "fontes_falha": [],
   "categorias": [
     {
       "id": "ecommerce",
       "nome": "E-commerce & Varejo",
       "itens": [
         {
-          "titulo": "Ceia de Natal ganha adaptações com mudanças nos hábitos alimentares dos brasileiros",
-          "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/17/12/2026/economia/ceia-de-natal-ganha-adaptacoes-com-mudancas-nos-habitos-alimentares-dos-brasileiros/",
-          "ts": 1797518203000,
-          "data": "2026-12-17T14:36:43.000Z"
+          "titulo": "Como Vivo, HEINEKEN, Leroy Merlin e Alelo transformam conhecimento do cliente em novos negócios",
+          "fonte": "Consumidor Moderno",
+          "url": "https://consumidormoderno.com.br/transformam-conhecimento-cliente-novos-negocios/",
+          "ts": 1797598860000,
+          "data": "2026-12-18T13:01:00.000Z"
         },
         {
-          "titulo": "Pop Mart inaugura na 5ª Avenida, em Nova York, primeira fagship global da marca nos EUA",
+          "titulo": "Orçamento de 2027 chega a R$ 7,5 trilhões e prevê salário mínimo de R$ 1.743",
           "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/17/12/2026/nrf-retails-big-show/pop-mart-inaugura-na-5a-avenida-em-nova-york-primeira-fagship-global-da-marca-nos-eua/",
-          "ts": 1797515833000,
-          "data": "2026-12-17T13:57:13.000Z"
+          "url": "https://mercadoeconsumo.com.br/18/12/2026/economia/orcamento-de-2027-chega-a-r-75-trilhoes-e-preve-salario-minimo-de-r-1-743/",
+          "ts": 1797596649000,
+          "data": "2026-12-18T12:24:09.000Z"
         },
         {
-          "titulo": "Governo de SP formaliza intervenção em Linhas 8 e 9 da ViaMobilidade",
+          "titulo": "Hering inaugura loja conceito em Copacabana com ambiente inspirado em casa brasileira",
           "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/17/12/2026/economia/governo-de-sp-formaliza-intervencao-em-linhas-8-e-9-da-viamobilidade/",
-          "ts": 1797513184000,
-          "data": "2026-12-17T13:13:04.000Z"
+          "url": "https://mercadoeconsumo.com.br/18/12/2026/noticias-varejo/hering-inaugura-loja-conceito-em-copacabana-com-ambiente-inspirado-em-casa-brasileira/",
+          "ts": 1797573843000,
+          "data": "2026-12-18T06:04:03.000Z"
         },
         {
-          "titulo": "Medley aposta em conhecimento regional para fortalecer presença nas farmácias",
+          "titulo": "Terceirização cognitiva: a cada acerto da IA, alguém para de questionar",
           "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/17/12/2026/noticias-varejo/medley-aposta-em-conhecimento-regional-para-fortalecer-presenca-nas-farmacias/",
-          "ts": 1797487475000,
-          "data": "2026-12-17T06:04:35.000Z"
+          "url": "https://mercadoeconsumo.com.br/18/12/2026/artigos/terceirizacao-cognitiva-a-cada-acerto-da-ia-alguem-para-de-questionar/",
+          "ts": 1797573833000,
+          "data": "2026-12-18T06:03:53.000Z"
         },
         {
-          "titulo": "Escala 5×2 e Natal desafiador: desenvolva quem já está dentro",
+          "titulo": "Rede Drogal inaugura 500ª loja e planeja abrir outras 50 unidades em 2027",
           "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/17/12/2026/artigos/escala-5x2-e-natal-desafiador-desenvolva-quem-ja-esta-dentro/",
-          "ts": 1797487439000,
-          "data": "2026-12-17T06:03:59.000Z"
+          "url": "https://mercadoeconsumo.com.br/18/12/2026/noticias-varejo/rede-drogal-inaugura-500a-loja-e-planeja-abrir-outras-50-unidades-em-2027/",
+          "ts": 1797573733000,
+          "data": "2026-12-18T06:02:13.000Z"
         },
         {
-          "titulo": "A loja física está mudando de endereço, tamanho e propósito. O varejo europeu já entendeu isso",
+          "titulo": "Leroy Merlin adota 3 mil smartphones para agilizar atendimento nas lojas",
           "fonte": "Mercado&Consumo",
-          "url": "https://mercadoeconsumo.com.br/17/12/2026/noticias-varejo/a-loja-fisica-esta-mudando-de-endereco-tamanho-e-proposito-o-varejo-europeu-ja-entendeu-isso/",
-          "ts": 1797487369000,
-          "data": "2026-12-17T06:02:49.000Z"
+          "url": "https://mercadoeconsumo.com.br/18/12/2026/noticias-varejo/leroy-merlin-adota-3-mil-smartphones-para-agilizar-atendimento-nas-lojas/",
+          "ts": 1797573703000,
+          "data": "2026-12-18T06:01:43.000Z"
+        },
+        {
+          "titulo": "How Walmart is testing the premium beauty proposition",
+          "fonte": "Modern Retail",
+          "url": "https://www.modernretail.co/marketing/how-walmart-is-testing-the-premium-beauty-proposition/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+          "ts": 1797570000000,
+          "data": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "titulo": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
+          "fonte": "Modern Retail",
+          "url": "https://www.modernretail.co/operations/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+          "ts": 1797551169000,
+          "data": "2026-12-17T23:46:09.000Z"
+        },
+        {
+          "titulo": "Indústria do sorvete prevê aumento das vendas com o fim da escala 6×1",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/17/12/2026/economia/industria-do-sorvete-preve-aumento-das-vendas-com-o-fim-da-escala-6x1/",
+          "ts": 1797544131000,
+          "data": "2026-12-17T21:48:51.000Z"
+        },
+        {
+          "titulo": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
+          "fonte": "Modern Retail",
+          "url": "https://www.modernretail.co/sponsored/unpacked-the-cart-abandonment-crisis-and-how-agentic-commerce-helps-solve-it/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+          "ts": 1797538120000,
+          "data": "2026-12-17T20:08:40.000Z"
+        },
+        {
+          "titulo": "Boteco da CM: O que a reforma tributária muda na conta do consumidor?",
+          "fonte": "Consumidor Moderno",
+          "url": "https://consumidormoderno.com.br/boteco-da-cm-reforma-tributaria-muda-conta-consumidor/",
+          "ts": 1797530856000,
+          "data": "2026-12-17T18:07:36.000Z"
+        },
+        {
+          "titulo": "Vendas online no Natal devem movimentar mais de R$ 33 bilhões no país - Acia Araçatuba",
+          "fonte": "Acia Araçatuba",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSC1kQWVwdXBiNHdYQ0JjbG50eXZ0UnNQVVhrUXZwVmZDYmxlR24yOGF1RUdJV0lVYTBvUVlBU2VudllXVVFmY2pZUmcxOGd5ZHZJMHFyRzBUamNLcElJY0dzdXYyRnpFUUdFWEhKX19XZDZxdEtXcFJ1VnZxQkNqRTl4bG5vX3BDWm44RWYzS05SZmc?oc=5",
+          "ts": 1797486636000,
+          "data": "2026-12-17T05:50:36.000Z"
         },
         {
           "titulo": "How THC brands are pivoting following the federal hemp ban",
@@ -79,48 +119,6 @@
           "url": "https://consumidormoderno.com.br/tema-repetitivo-1396-stj-adia-decisao/",
           "ts": 1797457326000,
           "data": "2026-12-16T21:42:06.000Z"
-        },
-        {
-          "titulo": "GenZ amplia critérios de escolha para as compras de Natal 2026",
-          "fonte": "Consumidor Moderno",
-          "url": "https://consumidormoderno.com.br/genz-criterios-compras-natal-2026/",
-          "ts": 1797448516000,
-          "data": "2026-12-16T19:15:16.000Z"
-        },
-        {
-          "titulo": "Buscas por como desativar o Muse surgem um dia após a estreia - E-Commerce Brasil",
-          "fonte": "E-Commerce Brasil",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHVkUnFFdzFQbjhvdHpVa2ZOZGVpRzdzY1hTdTRUY1U1Y0ZvSkxFX1hnTlY3dmR5cjB5UC1qVWg1VWFYWFAwdlFnSnFaWU9BbHF0djNNeEhUeTZsSXUwalB2SS11RmpicE9jVWNBLVNqcWNWb3N3WTE5Y1gxVlRWLVVPVDFuRWp5SDFFQWJSMVA?oc=5",
-          "ts": 1797425700000,
-          "data": "2026-12-16T12:55:00.000Z"
-        },
-        {
-          "titulo": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
-          "fonte": "Modern Retail",
-          "url": "https://www.modernretail.co/marketing/usa-fencing-is-courting-luxury-brands-ahead-of-the-2028-olympics/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-          "ts": 1797397200000,
-          "data": "2026-12-16T05:00:00.000Z"
-        },
-        {
-          "titulo": "Natal sem bets, para onde vai o dinheiro dos brasileiros?",
-          "fonte": "Consumidor Moderno",
-          "url": "https://consumidormoderno.com.br/planejamento-financeiro-natal/",
-          "ts": 1797364748000,
-          "data": "2026-12-15T19:59:08.000Z"
-        },
-        {
-          "titulo": "IA sem apagão: o desafio de alimentar os data centers sem encarecer a energia no Brasil",
-          "fonte": "Consumidor Moderno",
-          "url": "https://consumidormoderno.com.br/data-centers-ia-consumo-energia-2030/",
-          "ts": 1797361019000,
-          "data": "2026-12-15T18:56:59.000Z"
-        },
-        {
-          "titulo": "2027: 7 conselhos para o empresário brasileiro vender mais,crescer e construir um negócio de verdade",
-          "fonte": "Consumidor Moderno",
-          "url": "https://consumidormoderno.com.br/2027-conselhos-empresario-brasileiro/",
-          "ts": 1797359321000,
-          "data": "2026-12-15T18:28:41.000Z"
         }
       ]
     },
@@ -129,25 +127,109 @@
       "nome": "Beleza & Capilar",
       "itens": [
         {
-          "titulo": "Brasco Parfums une erva-mate e matcha em nova fragrância",
+          "titulo": "Luiza Barcelos entra no mercado de beleza com linha própria de maquiagem",
           "fonte": "Cosmetic Innovation",
-          "url": "https://cosmeticinnovation.com.br/brasco-parfums-une-erva-mate-e-matcha-em-nova-fragrancia/",
-          "ts": 1797514196000,
-          "data": "2026-12-17T13:29:56.000Z"
+          "url": "https://cosmeticinnovation.com.br/luiza-barcelos-entra-no-mercado-de-beleza-com-linha-propria-de-maquiagem/",
+          "ts": 1797603533000,
+          "data": "2026-12-18T14:18:53.000Z"
         },
         {
-          "titulo": "Mohda aposta em cores vibrantes para o verão com a linha Gel Effect",
+          "titulo": "Primeiro reality show de perfumaria estreia na TV francesa",
           "fonte": "Cosmetic Innovation",
-          "url": "https://cosmeticinnovation.com.br/mohda-aposta-em-cores-vibrantes-para-o-verao-com-a-linha-gel-effect/",
-          "ts": 1797512663000,
-          "data": "2026-12-17T13:04:23.000Z"
+          "url": "https://cosmeticinnovation.com.br/primeiro-reality-show-de-perfumaria-estreia-na-tv-francesa/",
+          "ts": 1797600588000,
+          "data": "2026-12-18T13:29:48.000Z"
         },
         {
-          "titulo": "L’Oréal compra 10% da Giorgio Armani em operação de € 5,5 bilhões",
+          "titulo": "Goodbond Lab estreia no mercado com linha de cuidados capilares",
           "fonte": "Cosmetic Innovation",
-          "url": "https://cosmeticinnovation.com.br/loreal-compra-10-da-giorgio-armani-em-operacao-de-e-55-bilhoes/",
-          "ts": 1797509684000,
-          "data": "2026-12-17T12:14:44.000Z"
+          "url": "https://cosmeticinnovation.com.br/goodbond-lab-estreia-no-mercado-com-linha-de-cuidados-capilares/",
+          "ts": 1797598658000,
+          "data": "2026-12-18T12:57:38.000Z"
+        },
+        {
+          "titulo": "Na era do GLP-1, Grupo Boticário antecipa tendência global contra o derretimento facial",
+          "fonte": "Cosmetic Innovation",
+          "url": "https://cosmeticinnovation.com.br/na-era-do-glp-1-grupo-boticario-antecipa-tendencia-global-contra-o-derretimento-facial/",
+          "ts": 1797596436000,
+          "data": "2026-12-18T12:20:36.000Z"
+        },
+        {
+          "titulo": "Do maximalismo ao glow: conheça as apostas da moda e da beleza para 2027 - GZH",
+          "fonte": "GZH",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWEJkWFdaWEtXSEJNaEhzaldBN1h4aE1GR0lmVTMxUFF3NUdMU1p6Q3RTYjZwSEdGbTl1ay1RbEd6YW1CT1RYWkhGNTItR0JnYU9vRjgwR1NwY2s0WDI4YzNpTjFlcVRmbmVSV05wRGNLc2NDVkZGQmR5bXNNVGxZS3Y3T3hVVXh6SVlmclJxOTdZakE1d09qd2V1cEMwaUEzYVREdVptRXpfQS0zNzRRUnJKUVdKeXh1VExXV3FaZ2hOZ3FSV0ViU1BNejZzU3RoOWtILVRma1B0Sy1VN2N2TzNrdkRTb3pTckR5Rw?oc=5",
+          "ts": 1797578292000,
+          "data": "2026-12-18T07:18:12.000Z"
+        },
+        {
+          "titulo": "Luxury Briefing: Jewelry’s rise is putting pressure on luxury fashion’s handbag business",
+          "fonte": "Glossy",
+          "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-jewelry-watches-luxury-handbags/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+          "ts": 1797570000000,
+          "data": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "titulo": "Glossy Pop Newsletter: How premium hand care became a holiday gifting hit",
+          "fonte": "Glossy",
+          "url": "https://www.glossy.co/pop/premium-hand-care-holiday-gifting/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+          "ts": 1797570000000,
+          "data": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "titulo": "Glossy Podcast: From Chanel to Gucci, these were 2026’s big luxury brand moments",
+          "fonte": "Glossy",
+          "url": "https://www.glossy.co/podcasts/glossy-podcast-from-chanel-to-gucci-these-were-2026s-big-luxury-brand-moments/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+          "ts": 1797570000000,
+          "data": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "titulo": "QC Spa of Wonders in Expansion Mode",
+          "fonte": "WWD Beauty",
+          "url": "https://wwd.com/beauty-industry-news/wellness/qc-spa-of-wonders-expansion-ceo-strategy-milan-lake-como-france-1239503891/",
+          "ts": 1797570000000,
+          "data": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "titulo": "Rugól renova apresentação de seu creme facial mais clássico",
+          "fonte": "Cosmetic Innovation",
+          "url": "https://cosmeticinnovation.com.br/rugol-renova-apresentacao-de-seu-creme-facial-mais-classico/",
+          "ts": 1797538429000,
+          "data": "2026-12-17T20:13:49.000Z"
+        },
+        {
+          "titulo": "Koleston conecta beleza e futebol na final do Paulistão Feminino",
+          "fonte": "Cosmetic Innovation",
+          "url": "https://cosmeticinnovation.com.br/koleston-conecta-beleza-e-futebol-na-final-do-paulistao-feminino/",
+          "ts": 1797538081000,
+          "data": "2026-12-17T20:08:01.000Z"
+        },
+        {
+          "titulo": "TJ confirma pena a homens por roubo de cabelos avaliados em mais de R$ 100 mil - Tribunal de Justiça de Santa Catarina",
+          "fonte": "Tribunal de Justiça de Santa Catarina",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa2lRZXV3dEV5akZFZV9OdE5oNlhGekVoSE9RY0xYSjlRM0xLa1ViRHN2NTRabE11bWw0eURpRm5RcGZXS3Q2Y3VIdlVXY0JLYjZBYkJfcjhudTVYNDM3OW5Ka002TmJoSVh2TTN2WDBFSWFyWWMwdVV6bGFzd1pYVU9Hb1JScDl4cU1jLWptU3p0VFNXWkhIZU0zdXppNVBxLUJFOEVkTVpoREp1UWtZS3BsZU5MU3lsZkk1MHgyeVRTSmVjbnFQOVZlc2dKUQ?oc=5",
+          "ts": 1797535560000,
+          "data": "2026-12-17T19:26:00.000Z"
+        },
+        {
+          "titulo": "Biodance’s founder on the brand’s viral rise and expansion",
+          "fonte": "Glossy",
+          "url": "https://www.glossy.co/sponsored/biodances-founder-on-the-brands-viral-rise-and-expansion/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+          "ts": 1797532219000,
+          "data": "2026-12-17T18:30:19.000Z"
+        },
+        {
+          "titulo": "Shiseido’s Anessa Sun Care Will Globe-trot to Europe",
+          "fonte": "WWD Beauty",
+          "url": "https://wwd.com/beauty-industry-news/skin-care/shiseidos-anessa-sun-care-globetrot-europe-1239504037/",
+          "ts": 1797528840000,
+          "data": "2026-12-17T17:34:00.000Z"
+        },
+        {
+          "titulo": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide",
+          "fonte": "WWD Beauty",
+          "url": "https://wwd.com/beauty-industry-news/beauty-features/prequel-skin-care-ulta-beauty-nationwide-launch-1239503111/",
+          "ts": 1797526800000,
+          "data": "2026-12-17T17:00:00.000Z"
         },
         {
           "titulo": "Tratamentos para queda de cabelo: 4 novas tecnologias revolucionárias - ELLE Brasil",
@@ -155,90 +237,6 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OQW14aWZqVFpuOXV5QWl3SHlCVjdqM0lOeWdkaGNnUmxadmYzeTVjSk90cnFua09lLVRydTIzcVVTaGtpVlhZNUFMc2JXYTUwX1lubnBBX2txd0RMd2VLMGtQOG51eFhXcjA4?oc=5",
           "ts": 1797505311000,
           "data": "2026-12-17T11:01:51.000Z"
-        },
-        {
-          "titulo": "EXCLUSIVE: With Tossi, the Kalogeras Sisters Want to Be Curl Care’s Next Big Thing",
-          "fonte": "WWD Beauty",
-          "url": "https://wwd.com/beauty-industry-news/hair/kalogeras-sisters-curly-hair-care-brand-tossi-target-1239502245/",
-          "ts": 1797483660000,
-          "data": "2026-12-17T05:01:00.000Z"
-        },
-        {
-          "titulo": "Fashion Briefing: How lifestyle products and apparel are helping Adidas outshine its rivals",
-          "fonte": "Glossy",
-          "url": "https://www.glossy.co/fashion/fashion-briefing-how-lifestyle-products-and-apparel-are-helping-adidas-outshine-its-rivals/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-          "ts": 1797483600000,
-          "data": "2026-12-17T05:00:00.000Z"
-        },
-        {
-          "titulo": "Poshmark, ThredUp, Fashionphile ramp up holiday promotions as shoppers turn to resale",
-          "fonte": "Glossy",
-          "url": "https://www.glossy.co/fashion/poshmark-thredup-fashionphile-ramp-up-holiday-promotions-as-shoppers-turn-to-resale/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-          "ts": 1797483600000,
-          "data": "2026-12-17T05:00:00.000Z"
-        },
-        {
-          "titulo": "Jacques Janine Professionnel apresenta linha Hair Sun Protect para o verão",
-          "fonte": "Cosmetic Innovation",
-          "url": "https://cosmeticinnovation.com.br/jacques-janine-professionnel-apresenta-linha-hair-sun-protect-para-o-verao/",
-          "ts": 1797451987000,
-          "data": "2026-12-16T20:13:07.000Z"
-        },
-        {
-          "titulo": "Paixão abre Casa Paixão, experiência imersiva no Shopping Eldorado",
-          "fonte": "Cosmetic Innovation",
-          "url": "https://cosmeticinnovation.com.br/paixao-abre-casa-paixao-experiencia-imersiva-no-shopping-eldorado/",
-          "ts": 1797451876000,
-          "data": "2026-12-16T20:11:16.000Z"
-        },
-        {
-          "titulo": "Youth To The People lança hidratante facial com alga marinha nos EUA",
-          "fonte": "Cosmetic Innovation",
-          "url": "https://cosmeticinnovation.com.br/youth-to-the-people-lanca-hidratante-facial-com-alga-marinha-nos-eua/",
-          "ts": 1797450511000,
-          "data": "2026-12-16T19:48:31.000Z"
-        },
-        {
-          "titulo": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy",
-          "fonte": "WWD Beauty",
-          "url": "https://wwd.com/beauty-industry-news/skin-care/procter-gamble-beauty-acquire-drmtlgy-1239501587/",
-          "ts": 1797444000000,
-          "data": "2026-12-16T18:00:00.000Z"
-        },
-        {
-          "titulo": "Como ganhar dinheiro na área da beleza: por onde começar - Serasa",
-          "fonte": "Serasa",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UdGs0ZVpZQzVIYnF4blpiZFZQV05kTUJEMUtBcW84eVZhU253bzhRYzZBTjFNeGQ0UnZIMzYyYWN4dVFrOFd1dW5NcHU4c1NtbGJ4ZjlDanM1SVE2eFZlQ2NCVGtZM0kwODU0anBJaUlMUQ?oc=5",
-          "ts": 1797428700000,
-          "data": "2026-12-16T13:45:00.000Z"
-        },
-        {
-          "titulo": "Proteção solar e cabelo alinhado: veja cosméticos para quem pratica esporte - UOL",
-          "fonte": "UOL",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcGxOaUdmQm13RVJNX2liWkllRUZuQ2tuUlVha195blF6LVBIdGJwcUFUbl9pektVZ01nTnF4TDBSU3NzeGZuM08zNEVHeEt5M0hMSHpDZXBxZUpoelljRmEteFZqS0U1Zm9wc0oweEVHX0pNNzIzLU5yUlZhLThkZnBqV0ZFd3lEZ2tJZkNPa25TcW5OeXVvSUFRUFp6V0x0RUhESWswTVRaWWd1UlhiVi1vVHBxSVkwOHpOc2ZPMzFQM3Z5bnFWWENmZTJIaGJjVDE1bjlTSW10U3c?oc=5",
-          "ts": 1797409800000,
-          "data": "2026-12-16T08:30:00.000Z"
-        },
-        {
-          "titulo": "With the Rise of ‘Cycle Syncing,’ Personalized Skin Care App Dermasync Is Born",
-          "fonte": "WWD Beauty",
-          "url": "https://wwd.com/beauty-industry-news/skin-care/cycle-syncing-personalized-skin-care-app-dermasync-1239499959/",
-          "ts": 1797397260000,
-          "data": "2026-12-16T05:01:00.000Z"
-        },
-        {
-          "titulo": "Wellness Briefing: Everything that was ‘in’ and ‘out’ on ClassPass this year, plus news",
-          "fonte": "Glossy",
-          "url": "https://www.glossy.co/beauty/wellness/wellness-briefing-everything-that-was-in-and-out-on-classpass-this-year-plus-news/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-          "ts": 1797397200000,
-          "data": "2026-12-16T05:00:00.000Z"
-        },
-        {
-          "titulo": "How M.M.LaFleur uses Slack for customer engagement and IRL events",
-          "fonte": "Glossy",
-          "url": "https://www.glossy.co/fashion/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-          "ts": 1797397200000,
-          "data": "2026-12-16T05:00:00.000Z"
         }
       ]
     },
@@ -247,46 +245,74 @@
       "nome": "Investimento & Mercado",
       "itens": [
         {
-          "titulo": "Caravela investe em startup que ataca o custo oculto das más decisões (com IA, é claro)",
+          "titulo": "Biolab compra MedQuímica, da indiana Lupin, e assume R$ 250 milhões em dívidas",
           "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/startups/caravela-investe-em-startup-que-ataca-o-custo-oculto-das-mas-decisoes-com-ia-e-claro/",
-          "ts": 1797514868000,
-          "data": "2026-12-17T13:41:08.000Z"
+          "url": "https://neofeed.com.br/negocios/biolab-compra-medquimica-da-indiana-lupin-e-assume-r-250-milhoes-em-dividas/",
+          "ts": 1797597636000,
+          "data": "2026-12-18T12:40:36.000Z"
         },
         {
-          "titulo": "Os homens estão adotando em massa esta marca brasileira de colônia - FashionNetwork Brasil",
-          "fonte": "FashionNetwork Brasil",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaE1fel9vbDNxWnVBRWM2bXlTd2RodzY1WHdYOE90dG1JVExGczRwWGlYRHJXNVQ3dHBTX2xQbHhjS0lKaV90dXE2RG5HQkhuNU5YQUVoTTktRzQ2ODBEMW0ycmpWQTVKWXFuV0pSV2loQTAxNkdVWHlrVFM1NU1UZjRSdkpKN1F6VWNjWFl6VUhLeEctX0lqR0M5WExKazRSNHI5eDJzZDkwRjdIdHlRU1IyR2M?oc=5",
-          "ts": 1797509432000,
-          "data": "2026-12-17T12:10:32.000Z"
+          "titulo": "Uma nova safra de títulos do agronegócio: mais simples e isentos de imposto",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/uma-nova-safra-de-titulos-do-agronegocio-mais-simples-e-isentos-de-imposto/",
+          "ts": 1797591310000,
+          "data": "2026-12-18T10:55:10.000Z"
         },
         {
-          "titulo": "Reforma Tributária, escala 5×2 e El Niño: a difícil equação das empresas para equilibrar as margens",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/reforma-tributaria-escala-5x2-e-el-nino-a-dificil-equacao-das-empresas-para-equilibrar-as-margens/",
-          "ts": 1797504986000,
-          "data": "2026-12-17T10:56:26.000Z"
+          "titulo": "P&G Purchase Of Derm-Backed Skin Care Would End Its Beauty M&A Drought - HBW Insight",
+          "fonte": "HBW Insight",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNa3dWNnQzclk1X0RGM1NJNnZ5VHNteTdna2ZEdl8zZGxMckE3ZUFCVE5kY3dSNVlSRTFRTlVxeEp1aS13TVhfSTktWV90c1F6UUs0dnBpS3FpcC10RXY3UDBRa2pQdEZpbzhZLXFHMmJ5czdBdERoRE1DeXI1RDFEQWloWmExQ2VwYlVacEFSeVJWRnlaZ1llRE9JQUxRbTY4c3N1VHJjMGkwNVVHYTcwdnV1cWVPNEUtbGw2RjdMRl9kLU5BR0FlZE4yMzRPei1abnVPeFlaaGNCRl82TU9scFExcTV0QUJTRDJqMmthVlk?oc=5",
+          "ts": 1797569308000,
+          "data": "2026-12-18T04:48:28.000Z"
         },
         {
-          "titulo": "O Brasil terá mais consultores do que assessores de investimentos?",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/videos/o-brasil-tera-mais-consultores-do-que-assessores-de-investimentos/",
-          "ts": 1797504678000,
-          "data": "2026-12-17T10:51:18.000Z"
+          "titulo": "Como o Malbec, do Boticário, se tornou o perfume masculino mais vendido do mundo - InfoMoney",
+          "fonte": "InfoMoney",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjlxVG5ZdGdyUHNsVW1mSE5UVUJQamtsYS1udzYtV2xIZUc0NmNCTG5fS0ZOWVhNNUVrYnNPN0FOb25mNWctV3Z4THJMUHRadjMtdE55YzAtZThrTFBQSHU2MktvQ21NVnc4QTM2ZU04VC1VQ2I0dWZfeGQ3R2RDT0wxTWxWSVFWS09KcF9venFmU3MydTdvSWhnLVlFYnBlZ0xoTHpMbzdMV1JVYzlfQU5NbzVjTUhC0gG-AUFVX3lxTE91M05ITmVpcHN5LTF6WURWV0sycmZSNHRLV1FPb3Z5Z3E1Y05tNEstX0x4WlQ5Q0ktRDdvZ3BRMzk1QjVzdTczY045QWc3Y0V1enFiNllDcTBZamVoRnZ3d3Q4aWlfQldxc0tCaFduU0RlS1JBVUdSdHhndzlNZy1pZ2EzTHNkUGtlWXNPblFtLUItSUF6UjNnTWNRWGt1UkhCY3BSVDJPNi11SWd4UVpDMXdoY2xLSGlvZWhnLUE?oc=5",
+          "ts": 1797543681000,
+          "data": "2026-12-17T21:41:21.000Z"
         },
         {
-          "titulo": "A estratégia da Simpar para mexer no ponteiro do retorno sobre o capital investido",
+          "titulo": "Sem disputa, mas com ágio de sobra, Inframerica mantém aeroporto de Brasília",
           "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/videos/call-de-negocios/a-estrategia-da-simpar-para-mexer-no-ponteiro-do-retorno-sobre-o-capital-investido/",
-          "ts": 1797504611000,
-          "data": "2026-12-17T10:50:11.000Z"
+          "url": "https://neofeed.com.br/negocios/sem-disputa-mas-com-agio-de-sobra-inframerica-mantem-aeroporto-de-brasilia/",
+          "ts": 1797543324000,
+          "data": "2026-12-17T21:35:24.000Z"
         },
         {
-          "titulo": "Com stablecoins, Avenue abre caminho para o dinheiro circular sem fronteiras",
+          "titulo": "Como a dona do Spoleto e Casa do Pão de Queijo mantém o “forno aceso” para fugir da acomodação",
           "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/brand-stories/apresentado-por-avenue/com-stablecoins-avenue-abre-caminho-para-o-dinheiro-circular-sem-fronteiras/",
-          "ts": 1797504540000,
-          "data": "2026-12-17T10:49:00.000Z"
+          "url": "https://neofeed.com.br/bravamente/como-a-dona-do-spoleto-e-casa-do-pao-de-queijo-mantem-o-forno-aceso-para-fugir-da-acomodacao/",
+          "ts": 1797538065000,
+          "data": "2026-12-17T20:07:45.000Z"
+        },
+        {
+          "titulo": "Minas-Rio estreia novo modelo ferroviário sem concorrência e com riscos elevados",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/economia/minas-rio-estreia-novo-modelo-ferroviario-sem-concorrencia-e-com-riscos-elevados/",
+          "ts": 1797534971000,
+          "data": "2026-12-17T19:16:11.000Z"
+        },
+        {
+          "titulo": "A engenharia financeira da Blau Farmacêutica para bancar sua aposta em biotecnologia",
+          "fonte": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/a-engenharia-financeira-da-blau-farmaceutica-para-bancar-sua-aposta-em-biotecnologia/",
+          "ts": 1797532685000,
+          "data": "2026-12-17T18:38:05.000Z"
+        },
+        {
+          "titulo": "L’Oréal amplia presença no luxo com participação na Armani - Brazil Beauty News",
+          "fonte": "Brazil Beauty News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmMxZkVaOGVUU2VlNnpzOE9mUklwNGYtS0pJM0hBcGNIWW1nbWVpRW5sOHF6T0sweEcycVpuY1lFa01ESmNNMm8tLUt4c09sOGVHUk1lbVNqWFZhU2NDamE0T1J4bnpGMmFDSGpJMXlnTjlVXzl0YTRvMnhJX000Z3ZQMW1DZlFFenhFb2Rwcw?oc=5",
+          "ts": 1797530494000,
+          "data": "2026-12-17T18:01:34.000Z"
+        },
+        {
+          "titulo": "Beauty giants bet on specialist science-based skin care to fuel growth. - Personal Care Insights",
+          "fonte": "Personal Care Insights",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEowdGlLN014NmVHWE4tZmNhM0NVSm9KU1I2ZlZLS01oUTg3MWRVZEYtbjlEcUlGYXFHcTRfdl9KZjVpMzBtbUdDU3VRY2t2NkVRUnRvQkw2dXNTYUtfYWdfT0ZUblFUMlVfRjllRENQMG42RGt6UUpsM0dhUi0wUUVpNlFjdEhUWlEwM1pQTVFRRFh6dnNZ?oc=5",
+          "ts": 1797519215000,
+          "data": "2026-12-17T14:53:35.000Z"
         },
         {
           "titulo": "The Fashion and Beauty Deals That Defined 2026 - Vogue",
@@ -303,13 +329,6 @@
           "data": "2026-12-17T00:06:51.000Z"
         },
         {
-          "titulo": "Sete agências de rating e um desafio: transformar as notas locais de risco de crédito em “padrão global”",
-          "fonte": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/sete-agencias-de-rating-e-um-desafio-transformar-as-notas-locais-de-risco-de-credito-em-padrao-global/",
-          "ts": 1797459138000,
-          "data": "2026-12-16T22:12:18.000Z"
-        },
-        {
           "titulo": "P&G Returns To Beauty M&A With Drmtlgy Deal As It Seeks To Regain Ground In Skincare - Beauty Independent",
           "fonte": "Beauty Independent",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QOEJqNUZFUnhIekZGVWFOYTZpNlJfQnMzVlg1S0s4YnNqZkpEOVNSY3JFWGVheDdWNlM5ZEtTeEg3QzhFVldjUVNmenhfUE1qOF9DaFVjR2twUkdhbTlqN010S1prVTRqN3Fn?oc=5",
@@ -317,39 +336,11 @@
           "data": "2026-12-16T21:29:30.000Z"
         },
         {
-          "titulo": "After Kylie and Kim, Kourtney Kardashian Barker gets her own $1 billion beauty-adjacent deal with Lemme - Fortune",
-          "fonte": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcW9vVm0tMGJLYTdCdjNjaDRrUV9oRVV2d2VoSlhoOUMzNHpDdjBMOWNwODVjSVN3UkdPbHFveUdaTmluSVV3WnFCMldBTjhpVjFlSldoa1hHanp6YnNDUzF1dTV6MDR5azdkS2pHMGtDOEFqY1dYVWszZ0VpOWU5VVZaY240am85SUdMYXo5XzdLODc2dTMtVkZWaDZ6MjZzVnc?oc=5",
-          "ts": 1797436440000,
-          "data": "2026-12-16T15:54:00.000Z"
-        },
-        {
-          "titulo": "FarMelhor anuncia aquisição da Poupaqui e projeta faturamento de R$ 1 bilhão - Giro News",
-          "fonte": "Giro News",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM2tVbWIxS2lFWk5YQ0Y3QnhJQ29QSThhdDdoSmFpbF96OU0xa0I5dkxMM25ETmVQVno1bm13TUNWbVRwVUJPMVJOSFhFeEJJUXFGRmlEQ3l2XzB4ZVYwU3FXb3gwQTE0cEJHYWkzMm5hdWpsYk1TclJ0clBVYjF4dGhIWmllZ2U4QjFRZXBzRDNvV1p5V1l0dm11b3htdW9KelR5eVhad014VXVjT29FZlN4Z04?oc=5",
-          "ts": 1797426797000,
-          "data": "2026-12-16T13:13:17.000Z"
-        },
-        {
-          "titulo": "Desde fevereiro de 2025, Fabiana Paredes ocupa a posição de VP de vendas de cuidados com a casa da Unilever. No Brasil, a unidade de negócios é a 2ª maior do mundo para a fabricante, atrás apenas da Índia. 📍 Confira a matéria completa no link nos st - Instagram",
-          "fonte": "Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0cURMcG4wOW41U2daSkpCS3JtNUNYSHRRZzdpYjc0MDltdWZQR21tdy1RQmZUVjZaay1CMjJpT0JRajUtd2pBWWt4dkgydkZiaEE?oc=5",
-          "ts": 1797364859000,
-          "data": "2026-12-15T20:00:59.000Z"
-        },
-        {
-          "titulo": "EXCLUSIVE: The Quality Group Acquires Kourtney Kardashian Barker’s Lemme in $1 Billion Deal - WWD",
+          "titulo": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy - WWD",
           "fonte": "WWD",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHN1bkV0UVY4OXNBbmJocG9iUHJsLXp5OXc5ei1fTlMxVmJDc0JFbVhkbndzODAtYzRhVzBNeWdkR0ZYdjl3VlJSMU9fQmFkYmRuOXN0S3lTZnVXVWhFbE1YdHZrdk5raGhMR3hKa1NVWEpobnB0WmFVRGVDUkNDTTFDNlo4bGI3UzdoTnFQZEtaNlVKaUFjNXFLX2NkNkx2UEJ2WXd0MnZGQXpreXZVSHA5U1I?oc=5",
-          "ts": 1797356142000,
-          "data": "2026-12-15T17:35:42.000Z"
-        },
-        {
-          "titulo": "Nykaa Acquires Deepika Padukone’s Skincare Label 82 East - The Business of Fashion",
-          "fonte": "The Business of Fashion",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWI1VF95T2hzZUFxTmdRbmhiYlNCTFJfX1pVSFpZYXpUcURRYks3UnJZeG5GejFXbDhvUHRIbW84OXpWZVdESjF2WTB1cDZPN0k3WmNob1BiQ3I4bkxBYnpVTk8tWk9UcXNiR2UwbGFGcDFzd0NEMjJ2dUJhb3ZjZi1rVm5ZelkzZjBtMm1fMTNEd25WTGJHZHpDRkxsSDZFbkp3YTVraEV1QQ?oc=5",
-          "ts": 1797349158000,
-          "data": "2026-12-15T15:39:18.000Z"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenh2WnpkOFpfa2lTdWxkM0x3ZFl3OHZXdG1nR0VKOVVIdTNhcExXRldIZUlibHYtNnF2WDdUYmNYUWZ2TVE4OVZuVHpRNVZDYnpVTDBBWXhBRjh1ak1RZVVjaGpYbzVBcnZYQ3dBcUZpQXBRdk1ueWt3eVFQdDFvNWhlVjAwR2FnaFlfZFZ1VzBMRU9Nb3ZuNjFVV1o?oc=5",
+          "ts": 1797444080000,
+          "data": "2026-12-16T18:01:20.000Z"
         },
         {
           "titulo": "M. Dias Branco conclui aquisição de 80% da Grespan e amplia atuação no mercado de alimentos congelados - Portal IN - Pompeu Vasconcelos",
@@ -357,6 +348,13 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdVVyNFpNeVRpX0FTVjctLUJSajZaQmJHeXhFWGt6RmtBZmwyelN2NXdSbDBINjlVYVZsOTMwSTBOS0JsdmtPMjRTVkIwZ3NfYTd3NzJsRm9mS0xwT0ZzbUM4ZnUxQl9vRUxQUEdXd2QydkVKSkdldENHU3VKaktsNXB3QVJjWEhYbTBvell4ODdXREVDd2R5Zm1LZHVTR0s3LS1RSWpKTGh3dXBnWWZ6ZVZWc01lMVpYUmdwSEVIVmprOWZFM29nd0tnNXNsWS1ZU3lZNA?oc=5",
           "ts": 1797342840000,
           "data": "2026-12-15T13:54:00.000Z"
+        },
+        {
+          "titulo": "Nova temporada de Beleza Fatal pode ser cancelada após fusão de Warner e Paramount - Observatório da TV",
+          "fonte": "Observatório da TV",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZTEwUkNBRHdndXAtRDQyX0VRX0VNbnVWTmx3enpMY1ZwSUZEdlFRbDZNQ3liNHJaNnh6X1hPUDJwUkdDV2ZEMlVLbERfX20xU1h5c1R2U3pNY0cyTkpGOVd2Z3kydTctZE5LenUxME9hRzdjaTRtOVI2dkh1aENHUE9NWENXTnJCRzZfU1hMWGh3Xzc0ZG1URlRnWXNxNjBmVEtFb0pfNlJkaVlOZC1EeGFtU0FHOEZrQkVZcWtBN3M?oc=5",
+          "ts": 1797019472000,
+          "data": "2026-12-11T20:04:32.000Z"
         }
       ]
     },
@@ -365,11 +363,32 @@
       "nome": "Logística",
       "itens": [
         {
+          "titulo": "Amazon testa robôs de entrega que levam pacotes até a porta em Austin - E-Commerce Brasil",
+          "fonte": "E-Commerce Brasil",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUJiNnctUTBhdGhPMmVPVnRLNTNGeWlxUXExY3RFa3lWalFmVkx0V2YzZVZMM1V4UFVmaFdYMDJGWjdGd0lnc0YtX2xmWXRqd2E2S1k3YzdqTGI5d2k3TDNVN0U4bWVYRDdHY2lDSnJNOFZCLXRxZG9CWDhWc3JuNDdXLVVPUQ?oc=5",
+          "ts": 1797531477000,
+          "data": "2026-12-17T18:17:57.000Z"
+        },
+        {
+          "titulo": "Custo invisível do Natal: como a ciência de dados salva o frete e economiza até 12% nas empresas - bra1.com.br",
+          "fonte": "bra1.com.br",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORFB5MmdPa0Mya3VpOGF6VnJmMXhGSmtaM2JmMmdZbzZmSkZKNGVKbXdCZkRZU0JsR2FYZk81NUxTVXd3TUdvX09LaW1zdUNsVnNKVnVwd01XUk9FWF9uTjNBUnV5RkhDMnNwRG9wN25acDZlSVJnbjYxRGZ1Z183WnJqOXczUVdra1RvTGppZ3hhWWEyUjlYeTE4NXpfN3BvMGktWU9YZ1JnZDJaZzBBTm5wV1RDZExEZER0SEdCaUNwUkNGUlhkX0wzY0tyT3FheUFJ?oc=5",
+          "ts": 1797522668000,
+          "data": "2026-12-17T15:51:08.000Z"
+        },
+        {
           "titulo": "Novo Porto Seco de Foz do Iguaçu terá capacidade para receber 2 mil caminhões por dia - Tecnologística",
           "fonte": "Tecnologística",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZDBnZ1A1UnJxOE03T2FlcEVubnVVTEM4M2pmLXlZQkpUdWVDSXplVEFXLUdMZkF6VTliVTc5NnQzNW5PREtFZ19aMllPdXg4cTRLbEkzUTZwdWY5Y241OE1qYzQzeXhkZjdudlBJbGZwZkM0Ti1naS1JOG4yS2FRYlFjeEVhdnk5Sk51TVpvczBmWlV6YmNIZmJGQy1HUEFkb2FJLUxZMWNNWS1qbGM2OXg1OGRsTzNHc1JBX2xPeTFtNU43QURjTFEwbmVjVEMzeHJoN01DZ0M2c3JMV3lIQVZQbWY?oc=5",
           "ts": 1797457249000,
           "data": "2026-12-16T21:40:49.000Z"
+        },
+        {
+          "titulo": "Logística de pós-venda da BYD expede cerca de 130 mil peças por mês - Mundo Logística",
+          "fonte": "Mundo Logística",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vMkF6VnQ3WVRRYUVRTlFiSEM1bGVVWHdKdVZ1X05ZNXlaaFpmaFR1azE5SFhzQmZxeGN0LTFsY3JXd194YmVwUmRjYktMczFpNi1rN3RVN3o5TThrNkZZXzA0RUlqYUlXWEd2Qy0zUFJ4MlNNMENzNk9B?oc=5",
+          "ts": 1797453736000,
+          "data": "2026-12-16T20:42:16.000Z"
         },
         {
           "titulo": "Amazon expande escalas de trabalho 3x2 e 4x3 para toda a operação logística no Brasil - Mundo Logística",
@@ -400,11 +419,11 @@
           "data": "2026-12-15T14:20:30.000Z"
         },
         {
-          "titulo": "Com R$ 150 milhões, Master Cargas aposta em Ponta Grossa em meio à corrida por galpões no Centro-Sul - Portogente",
-          "fonte": "Portogente",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWWlvWUxnTXROMHNuUTNsQ1pFbjlMYzdiSW1uMXdzbTRlUDl2R2t0MGlpSC1pcGpWRWRHVTc3ZWRrOXBJMmlrSUI0Y05nTWVYNm9yMU55NDZjSkhabFpNRzE0U2o3WVdTVmtsYlNOYVpmaWhYY1htdldSNUJzVVYzN0FSc1otZXp2M0NQVU9maUpKQWJBcjBXRXNxMTNPcnZ0dGl5d1p4N1ZvRHI1dm5aam0zV3dOTUhaMXcySVRlZ2xPWjhBTEhuNDZuV1Bab2JvZTNscnFwS0ZtUjgwWXZZcDUzZXp3RzAzYTBEVGMzUUcyd1E?oc=5",
-          "ts": 1797292108000,
-          "data": "2026-12-14T23:48:28.000Z"
+          "titulo": "Master Cargas Brasil investe R$ 150 milhões em complexo logístico em Ponta Grossa (PR) - Mundo Logística",
+          "fonte": "Mundo Logística",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYUxhSmllTmFuTG9IVU9qUHZrNWlyUFlaYlJ4SVozQ01QdDZMOHQ0OG83ZWpIdjVpZU9kZTFUQUpDNHpCdVkxdG9CUmE2cDNWalhzVHpnQm1Uc2tMSGsxY1pmX3E0aTRoR0M1WWVxQjJUWjlUcThYSzE4bll2UVd3cEM0a2hscGFHNHdGS3BuekZpaGNsb2c?oc=5",
+          "ts": 1797340977000,
+          "data": "2026-12-15T13:22:57.000Z"
         },
         {
           "titulo": "Master Cargas Brasil consolida operação logística Full Service em Ponta Grossa e fortalece plano de negócios - Business Moment",
@@ -421,27 +440,6 @@
           "data": "2026-12-14T15:47:39.000Z"
         },
         {
-          "titulo": "RealtyCorp prevê logística com vacância de 3% a 5% em 2027 e avanço corporativo regional - Brasil Inovador",
-          "fonte": "Brasil Inovador",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFFkbHpfUGJyVTFrMVRfaU8yUE5ORjV5OUl4cFR5c3lBTWpqSVo4UEs5ekdNUWl2N0FNWWNRbno1bjNyaHZPVnN2QkNmVlF2N1VLLXhYODFCSEFyNm5lT2JXazdPVzk2SG1sRkZIYzdhVk5YczdNaHpDc2NPa01xenpsdWVIdVBnb1ZLRzlQLWlCOGYyRHJLOHJyd0JBRk02bzJ1Q3lnN2JTSlpQR1ZlVkVyVFdveEQz?oc=5",
-          "ts": 1797018305000,
-          "data": "2026-12-11T19:45:05.000Z"
-        },
-        {
-          "titulo": "Expansão do e-commerce e Reforma Tributária redesenham o mapa da logística no Brasil - Mundo Logística",
-          "fonte": "Mundo Logística",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXJwR3A0QU91U0pmRmZSTUs0VnI0WjZqSy1fTmtjbnJ3Vmk3Ml9IcUJOck9LNFFiOENZajExOVJHRkxTZFEtYS1iSWFrcnBVQUhCTmVaeVZSX0JTSnlwdklGckJLWjVUa0FoQjFVeHlqUTVOazVWb3Y0Q0N2b01pelY5SlFPLTE1Zk0tdWFwb25xUHdSNnF3a2hjTzFtS1VVeTVHU1l5ZEFIZw?oc=5",
-          "ts": 1796994166000,
-          "data": "2026-12-11T13:02:46.000Z"
-        },
-        {
-          "titulo": "CAP Logística amplia operação em Paranaguá e investe em armazenagem de produtos secos - Tecnologística",
-          "fonte": "Tecnologística",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVXdXa0IwcXRiWTROb2prc3pWZ1I2SlhtdmVQbzA4VUFpazQ5ck1LT1pEaXZmbUZhejhIY0lZVGxndVpCN3oxYTctVmdWNWNqSVpTYnVyVnotSXhCM3lsNFFRQUpCb19YVlZmQ3NVTEdCY0FTdDdaWGZwWThvSWNYb0kwTldlUTF0bm1tbUdhRkZ6QnBWbXl1RUFIUEE4REdVM1RvYjZMbHBUdUN1bDdwalR5ajI0OVEzVEVHbEFpcldHbjEzdU1BbVVqdE1zT2NwYmZMZ0paeHlqakItMjJydg?oc=5",
-          "ts": 1796821547000,
-          "data": "2026-12-09T13:05:47.000Z"
-        },
-        {
           "titulo": "Aurora EADI Sorocaba amplia capacidade de armazenagem refrigerada em mais de 1 mil m³ - Tecnologística",
           "fonte": "Tecnologística",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdVpLc3ltd3pHX2JuREdIMWRkdGhJcDBITW1PYWpYc190ZV90QkxMOXc0TW9UODEtcERhVVZhdFdHREVIcnhCT1NSSEM0eHNOcGdpMGF6Y0Rhdm5qNDA4R0t3Tjk2cTJaWlZaT09jV25JN3V3aFdkY2s3SFJwQThObzZhRkt3bXAxSGI2Z1c2dnpBT0xCVWlNc3R5RjRLUjk3a1d4RDNmblZRWTV0djlMRXJ6d2Z5XzduY1hMaDVUZGxPNUEydW5ySmlSRC1nQm44SjdRV2p1cUFJRnJy?oc=5",
@@ -454,6 +452,13 @@
       "id": "concorrentes",
       "nome": "Concorrentes (lançamentos)",
       "itens": [
+        {
+          "titulo": "Agência de Comunicação - Grupo Goold reúne mais de 2 mil influenciadoras para apresentar novidades - Estadão Blue Studio",
+          "fonte": "Estadão Blue Studio",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2kzeFUwaGdMSnptUlRFZlRkSGpTb0JLTjRmb19HbXNtaWJSRjFrREhvVTJ6RG9ZeXg0d0VVbzV1Tk5xZTBqa1R4SEpva3FPSGdfMlozMzNydm1tNnNKOVY1TXQyUm96VElseDd2bjVzSTMtZ3dyU0NQQjNZLXUtM0E3VEhWdW40NTFtTkszN3BOMkNnblJFRzgxeVRQcmRBdi1ybjJ6MXl2TDRvU01KMWhnQlRHUXc3cVZSWXFpd0tVVXR4TE96bXNrT25DbkFaTUpmTmxfRDJrMk0?oc=5",
+          "ts": 1797519467000,
+          "data": "2026-12-17T14:57:47.000Z"
+        },
         {
           "titulo": "Luiza Barcelos entra no mercado de beleza com o lançamento da sua primeira linha de maquiagem - Portal Business",
           "fonte": "Portal Business",
@@ -476,18 +481,18 @@
           "data": "2026-12-15T12:12:21.000Z"
         },
         {
-          "titulo": "Perfumes unissex: 3 fragrâncias com aromas marcantes para homens e mulheres - Folha Vitória",
-          "fonte": "Folha Vitória",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUVLYkc3TWw5UFdfbWJKZzBxZE5KS0hGdmFFWlFENElWMDZJLURibDg3T3lQR09sUWJLSXVRZ0tSUVE2NkZqQVpyWUZEWEVGdGJ3bXlKemdjZnk3TkNSTjFaQ0ViaDJxaG1hYUVVWkRGRVZyWXBwU1pTRjJkMkNRdE5xR0dQSUoyMEJCRkJVdEhCZFlmTlBsbFdFLVNKRHNsYk80Zkxja19CZnpKWGJGUGlhS2s?oc=5",
-          "ts": 1797289016000,
-          "data": "2026-12-14T22:56:56.000Z"
-        },
-        {
           "titulo": "O Boticário leva perfumaria francesa e novas experiências de beleza a Joaçaba - G1",
           "fonte": "G1",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa0d2TV80UGpXd0lZQi1RWEczVjBJSUxObzBOZnc1YTVfd3JNUWgwOEJwWG1uNHA4S0xvdVg4eEp2QmFkLVgtNzhxLWYtM3NWdHZhRXNHOWJ0amtqSlBHdHlySjl0MkZUS2ZqTmNRUURpdUxrNEthTDE5Wmp0Zi1UNy1kRnlWemxCQ1hteWtmS1JnVVhmSVBfdWVzNHFxUFdZS1FtTXRuc0NSaE1RVV9QQy1DZDZGaFRVRmtNeUF6SVpJdVU1dmFOZWdnbUpWYjR5cDAwRDZqWk5fVEdudDlUWlpoYlEtMWNnRk42elVB?oc=5",
           "ts": 1797267659000,
           "data": "2026-12-14T17:00:59.000Z"
+        },
+        {
+          "titulo": "Lançamentos de beleza de novembro de 2026 que merecem entrar na sua nécessaire - Fashion Bubbles",
+          "fonte": "Fashion Bubbles",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2UwNEFqQnA4VktSM1ROQXNqTkRCZ3MyVHFpdHhfdDUzWTJYYlhhM2RaSVV6ZkhSU3A0cVhHWHBfWE1SaUJhLWhhc1lCQTZiWThwT3lkUWNtOHdPM3IyLUFReThFTzBhYlZrbDQ3b0Zad04xOWJ0czdyMlNMakdGb3daRl9DbXpDQkxlUEI3d1dXZw?oc=5",
+          "ts": 1796405708000,
+          "data": "2026-12-04T17:35:08.000Z"
         }
       ]
     },
@@ -496,46 +501,74 @@
       "nome": "Marketing & Venda Digital",
       "itens": [
         {
-          "titulo": "Vitru Educação se torna apoiadora da Copa Feminina",
+          "titulo": "FKD Creators contrata head de tecnologia e produtos",
           "fonte": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/marketing/vitru-educacao-se-torna-apoiadora-da-copa-feminina",
-          "ts": 1797517686000,
-          "data": "2026-12-17T14:28:06.000Z"
+          "url": "https://www.meioemensagem.com.br/gente/fkd-creators-contrata-head-de-tecnologia-e-produtos",
+          "ts": 1797603941000,
+          "data": "2026-12-18T14:25:41.000Z"
         },
         {
-          "titulo": "CreativeSP 2027: governo abre inscrições para eventos",
+          "titulo": "Como a diversidade está avançando nas empresas?",
           "fonte": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/comunicacao/creativesp-2027-governo-abre-inscricoes-para-eventos",
-          "ts": 1797513512000,
-          "data": "2026-12-17T13:18:32.000Z"
+          "url": "https://www.meioemensagem.com.br/marketing/como-a-diversidade-esta-avancando-nas-empresas",
+          "ts": 1797603570000,
+          "data": "2026-12-18T14:19:30.000Z"
         },
         {
-          "titulo": "PL das big techs: Senado aprova novas atribuições para o Cade",
-          "fonte": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/pl-das-big-techs-senado-aprova-novas-atribuicoes-para-o-cade",
-          "ts": 1797513077000,
-          "data": "2026-12-17T13:11:17.000Z"
+          "titulo": "Produto fora de estoque: como manter SEO e GEO - iMasters",
+          "fonte": "iMasters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVno3b2pScmZ0RVJOX3BQWW85c2QwZkJKZk05MHU1eWtvYy12NFBVaFhXUEYteGZDUEdXcTU3NktpZzVRbW56UktpYWxUUWY3MTdTaXNuT2tSa3ZOWUdrVHBLeUFuV2E2MUM3V2k0UkYxV0xMcXcxeWNZUVRwUXYzeXFSUHMxdzdJR1pUZzQ4UjBXY3gxMjdSYmxZUjh6cU00ekhIT2t6OA?oc=5",
+          "ts": 1797584892000,
+          "data": "2026-12-18T09:08:12.000Z"
         },
         {
-          "titulo": "Com Avenida Brasil e JN, Nubank assegura prime time da Globo",
+          "titulo": "O economista que quis cancelar o Natal",
           "fonte": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/com-avenida-brasil-e-jn-nubank-ocupara-prime-time-da-globo",
-          "ts": 1797512452000,
-          "data": "2026-12-17T13:00:52.000Z"
+          "url": "https://www.meioemensagem.com.br/opiniao/o-economista-que-quis-cancelar-o-natal",
+          "ts": 1797584798000,
+          "data": "2026-12-18T09:06:38.000Z"
         },
         {
-          "titulo": "Electrolux investe em integração de marca no BBB 27",
+          "titulo": "Os 10 fins de ano de Fernanda Montenegro com o Itaú",
           "fonte": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/electrolux-investe-em-integracao-de-marca-no-bbb-27",
-          "ts": 1797498284000,
-          "data": "2026-12-17T09:04:44.000Z"
+          "url": "https://www.meioemensagem.com.br/comunicacao/os-10-fins-de-ano-de-fernanda-montenegro-com-o-itau",
+          "ts": 1797584787000,
+          "data": "2026-12-18T09:06:27.000Z"
         },
         {
-          "titulo": "No Natal, consumo navegará entre e-commerce e loja física",
+          "titulo": "Retail media perde atração entre anunciantes da AL",
           "fonte": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/marketing/no-natal-consumo-navagara-entre-e-commerce-e-loja-fisica",
-          "ts": 1797498223000,
-          "data": "2026-12-17T09:03:43.000Z"
+          "url": "https://www.meioemensagem.com.br/midia/retail-media-perde-atracao-entre-anunciantes-da-america-latina",
+          "ts": 1797584633000,
+          "data": "2026-12-18T09:03:53.000Z"
+        },
+        {
+          "titulo": "Antena 1 cria emissora dedicada à música brasileira",
+          "fonte": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/antena-1-cria-emissora-dedicada-a-musica-brasileira",
+          "ts": 1797584594000,
+          "data": "2026-12-18T09:03:14.000Z"
+        },
+        {
+          "titulo": "FreteBarato cresce mais de 45% em 2026 e traz nomes de peso para 2027 - Economia SC",
+          "fonte": "Economia SC",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUZ1cUJoYlg1MHdfeldWMmxvZnJqV0lzNnp2d0lhZ3JQekJrSzg0cTNXRFE2WXYtWF9vTWtZYWctNzR6TF8yc0Z6SjhrcWJua3R0VzFQbGpIS25NSzIwVENZajJFYnBqSnhzcGhqbjZNbU5Ba1htRlc1eEVoV3RPUzNxU1lqbHA3VmxvWkJ1ZzlZbEpnRDFzOW1KdlYxSUxWV192enNR?oc=5",
+          "ts": 1797535153000,
+          "data": "2026-12-17T19:19:13.000Z"
+        },
+        {
+          "titulo": "ESPM abre inscrições para cursos de férias com mais de 200 opções de formação - Portal Revista Kdea 360",
+          "fonte": "Portal Revista Kdea 360",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa19IeG1RbVRJY1o4VUtHN1hZempMYzlaSXB1SnRIaUVUVmpDLU5xdTNRcXUydlo2cm5UaGg0bGxkMnhxeno4Qkhpc3p2eUNEb25SU3loM1JqM0hUTmozMkkwd2ZyVWlRVDFJY3oxSWpLT2FEYnBYdXJMRFhNVGVpSkZ1UlBPQlFiR19mLWZLdEptSWFGdmJ5M3FudnpPUWFhZzdFcGRiSWxxUkVVT3F4dDA1cC1sYmtyeGh5VHlUTQ?oc=5",
+          "ts": 1797442929000,
+          "data": "2026-12-16T17:42:09.000Z"
+        },
+        {
+          "titulo": "O desafio de aproximar a estratégia de mídia da operação do negócio - E-Commerce Brasil",
+          "fonte": "E-Commerce Brasil",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFZUcDJOSG9RdnpWb0RwUHQ1Q0hnVlkwUjVCVVFfN2lhRHYtMjNZdFJST1VEVWV0bTVMYmdYRVV2TDcyb0NtRWFoMzBWNUl5QjBsNUc1VGpwUFpzejhjcEpIeFhXU2h1QlNITll4Y2x0bU13Nmd4OXVkb0hTWHN6SDdYdmRPZW9xU1ZxNUdOdUlSeGt5azhpQXU5T1VYWVZtWWZBLThhUGFxV0ZCQTZF?oc=5",
+          "ts": 1797422400000,
+          "data": "2026-12-16T12:00:00.000Z"
         },
         {
           "titulo": "Como vender no TikTok Shop sem queimar a margem - E-Commerce Brasil",
@@ -545,39 +578,11 @@
           "data": "2026-12-15T15:20:00.000Z"
         },
         {
-          "titulo": "Conteúdo humanizado com UGC: como transformar experiências reais em autoridade e vendas - Gazeta da Semana",
-          "fonte": "Gazeta da Semana",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdm5fRGwxSzFxbEpINmhxNnNxUzZsUnFIRDZybWpBdjF4YjRFR2xMOGdVNzJ3ZE95NnhEVWw1NW9pb1pSZFlROVg5UEZBdW5rbGQ3ZFF5UXRxTm5ibEcya0dEeDFpSU1uX1pYNkd4aHVRNnVGa25oM1FMWGl2YXlsNFVLNHNraFdRaU9Ha1FvaW9OdkFNakQ2UjRvSnFLTURJaUlZNFhwQ0J2ZWlheTF4YnBZSVo2Smt0X0diRllZemt1LURkV21tMg?oc=5",
-          "ts": 1797339553000,
-          "data": "2026-12-15T12:59:13.000Z"
-        },
-        {
           "titulo": "AnaMid premia 97 projetos no Brasil Digital e Publisher Awards após 346 cases inscritos - Brasil Inovador",
           "fonte": "Brasil Inovador",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmJudjFWOG5wa0lqb2tlbHRoMGNfTjNoOEtWUUVLRDdDazNRTFlyNFdfV1lWZU5GWGthT3FmMWdSeUZYd3hRcnlrSl9JSXJBWnFyRkJEVnE5TTRLNFo3ODBadEhnT0Nfb2hZcmJjTEtPalpqOWNFOHVoaEFMX2dpbFpfZkZnUVdXR3JxUmdvaE5uNHQ4ZUJDVzFoLXF2S1I5UDZ0SHZuY0RtMk5jREhoal9RU1hIMi1BZ0E?oc=5",
           "ts": 1797075608000,
           "data": "2026-12-12T11:40:08.000Z"
-        },
-        {
-          "titulo": "Orçamento de marketing 2027: IA tira verba de mídia paga - iMasters",
-          "fonte": "iMasters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUzlRbW9VRTV5dXc2VTQtdXNBN3BHTU93NnFwZElFNXVGcVZhTkhJLW5aM3p2OUY2ZmRrdzJlLTV5TGhHQ0tBUlRHVW9xQUlhSE1sRU9uc2g2RTZkZHBWaU5xY3RMQi10M3YyaFgwdlF1Z2JfVlFtTkNGbXFIbXVRZnQwSEpZN1FHRGVKVGdyS1htS242X2xmS09ISWxQN0FPZ21GRmx2VUdiNHBnZktV?oc=5",
-          "ts": 1797066328000,
-          "data": "2026-12-12T09:05:28.000Z"
-        },
-        {
-          "titulo": "2027: o ano em que o e-commerce precisará voltar a ser humano - E-Commerce Brasil",
-          "fonte": "E-Commerce Brasil",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDVDU1ZjM3VjWS1pMmx6QU1ZX05nbkV0ODRsdUN6WTcwR0VkYUh5Tk5xeDRvemNzYjN4R2tqV2pkQnNDbUE5bG84dUNuMVp3OVBNcUg1bEk1V2xLTDhtUDlycG5sblJld0hFbmo4akV6OXU5THEwS3FjTVhsNHZpMFdIY0Y5dzRtQloxZTJWdmxEMEFRaG8xZGlqQTZfOHRiTnl6SEdB?oc=5",
-          "ts": 1796994000000,
-          "data": "2026-12-11T13:00:00.000Z"
-        },
-        {
-          "titulo": "AnaMid anuncia vencedores do Brasil Digital Awards e do Brasil Publisher Awards 2026 - CryptoID",
-          "fonte": "CryptoID",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2lFdVN5dFlFTzVBT1E2VEpaUjJuNUVMbi1Qd0RQZG9od09FSHhOa1VUVUttWVpFdGJYc0FILURKVXAySmlPeWdSRGdnOTFUWTFvRFM3YkZDM0FHV2FGV1JZMjFtU1dodk5LbV8yclRmNkNpa19YelF2UG9zU19HLVRZVm0xc3hwNWlEVlV6OWtTWWUzWjJTT3ZaUFdkenpGX2NGel9HdF9pZzhSbEFIenVKUTRnVmxYQlFNTUJHTzA3YnZJT2Fpa2RVVQ?oc=5",
-          "ts": 1796928405000,
-          "data": "2026-12-10T18:46:45.000Z"
         }
       ]
     }
